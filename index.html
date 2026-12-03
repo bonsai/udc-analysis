@@ -76,11 +76,11 @@
   <nav class="tabs" role="tablist" aria-label="ページ切替">
     <button role="tab" id="tab-btn-about" aria-controls="tab-about" aria-selected="true">概要</button>
     <button role="tab" id="tab-btn-analysis" aria-controls="tab-analysis" aria-selected="false">分析</button>
+    <button role="tab" id="tab-btn-charts" aria-controls="tab-charts" aria-selected="false">グラフ</button>
     <button role="tab" id="tab-btn-easy" aria-controls="tab-easy" aria-selected="false">やさしい傾向解説</button>
     <button role="tab" id="tab-btn-cases" aria-controls="tab-cases" aria-selected="false">個別案件</button>
     <button role="tab" id="tab-btn-minyo" aria-controls="tab-minyo" aria-selected="false">民謡プロジェクト</button>
     <button role="tab" id="tab-btn-join" aria-controls="tab-join" aria-selected="false">共同研究者募集</button>
-    <button role="tab" id="tab-btn-charts" aria-controls="tab-charts" aria-selected="false">グラフ</button>
 
   </nav>
 
@@ -181,7 +181,37 @@
   </section>
 
   <!-- ===== タブ3：やさしい傾向解説 ===== -->
-  <section class="panel easy" id="tab-easy" role="tabpanel" aria-labelledby="tab-btn-easy">
+  <!-- ===== タブ7：グラフ ===== -->
+<section class="panel" id="tab-charts" role="tabpanel" aria-labelledby="tab-btn-charts">
+  <div class="card">
+    <h2>受賞データをグラフで見る</h2>
+    <p>2015〜2025年の受賞データを、年別・賞別・テーマ別・タイプ別に可視化します。グラフは <strong>data/udc_awards.json</strong> を読み込んで自動集計します。</p>
+    <div class="nums">
+      <div class="num"><b id="chart-total">—</b><span>受賞データ件数</span></div>
+      <div class="num"><b id="chart-years">—</b><span>対象年数</span></div>
+      <div class="num"><b id="chart-theme-n">—</b><span>テーマ入力あり</span></div>
+      <div class="num"><b id="chart-type-n">—</b><span>タイプ入力あり</span></div>
+    </div>
+  </div>
+  <div class="chart-grid">
+    <div class="chart-card"><h3>年別の受賞データ件数</h3><div class="chart-box"><canvas id="chart-years-count" aria-label="年別受賞データ件数"></canvas></div></div>
+    <div class="chart-card"><h3>年別の賞の内訳</h3><div class="chart-box"><canvas id="chart-award-tiers" aria-label="年別の賞の内訳"></canvas></div></div>
+    <div class="chart-card"><h3>テーマ別の件数</h3><div class="chart-box"><canvas id="chart-themes" aria-label="テーマ別の件数"></canvas></div></div>
+    <div class="chart-card"><h3>タイプ別の件数</h3><div class="chart-box"><canvas id="chart-types" aria-label="タイプ別の件数"></canvas></div></div>
+  </div>
+  <div class="card">
+    <h2>集計上の注意</h2>
+    <ul>
+      <li>ここで数えているのは、公式審査結果に掲載された<strong>受賞データの登録件数</strong>です。応募総数や受賞確率を示すものではありません。</li>
+      <li>同じ作品が複数の賞・部門に掲載されている場合、別々のレコードとして数えます。ユニークな作品数とは一致しないことがあります。</li>
+      <li>テーマ・タイプのグラフは、該当項目が入力されているレコードのみを集計します。</li>
+      <li>賞の内訳は賞名の文字列から金賞級・銀賞級・銅賞級・特別賞等に機械的に分類した参考値です。公式の賞位体系そのものではありません。</li>
+    </ul>
+    <p class="chart-note" id="chart-status" role="status">グラフデータを読み込む準備ができています。</p>
+  </div>
+</section>
+
+<section class="panel easy" id="tab-easy" role="tabpanel" aria-labelledby="tab-btn-easy">
     <div class="card">
       <h2>このページについて</h2>
       <p>このコンテストで賞をとった作品、11年分ぜんぶ（298本）を調べました。その結果を、むずかしい言葉なしで説明するページです。数字は「分析」タブと同じ内容を、やさしく言い直したものです。</p>
@@ -598,35 +628,7 @@
 </div>
 </section>
 
-<!-- ===== タブ7：グラフ ===== -->
-<section class="panel" id="tab-charts" role="tabpanel" aria-labelledby="tab-btn-charts">
-  <div class="card">
-    <h2>受賞データをグラフで見る</h2>
-    <p>2015〜2025年の受賞データを、年別・賞別・テーマ別・タイプ別に可視化します。グラフは <strong>data/udc_awards.json</strong> を読み込んで自動集計します。</p>
-    <div class="nums">
-      <div class="num"><b id="chart-total">—</b><span>受賞データ件数</span></div>
-      <div class="num"><b id="chart-years">—</b><span>対象年数</span></div>
-      <div class="num"><b id="chart-theme-n">—</b><span>テーマ入力あり</span></div>
-      <div class="num"><b id="chart-type-n">—</b><span>タイプ入力あり</span></div>
-    </div>
-  </div>
-  <div class="chart-grid">
-    <div class="chart-card"><h3>年別の受賞データ件数</h3><div class="chart-box"><canvas id="chart-years-count" aria-label="年別受賞データ件数"></canvas></div></div>
-    <div class="chart-card"><h3>年別の賞の内訳</h3><div class="chart-box"><canvas id="chart-award-tiers" aria-label="年別の賞の内訳"></canvas></div></div>
-    <div class="chart-card"><h3>テーマ別の件数</h3><div class="chart-box"><canvas id="chart-themes" aria-label="テーマ別の件数"></canvas></div></div>
-    <div class="chart-card"><h3>タイプ別の件数</h3><div class="chart-box"><canvas id="chart-types" aria-label="タイプ別の件数"></canvas></div></div>
-  </div>
-  <div class="card">
-    <h2>集計上の注意</h2>
-    <ul>
-      <li>ここで数えているのは、公式審査結果に掲載された<strong>受賞データの登録件数</strong>です。応募総数や受賞確率を示すものではありません。</li>
-      <li>同じ作品が複数の賞・部門に掲載されている場合、別々のレコードとして数えます。ユニークな作品数とは一致しないことがあります。</li>
-      <li>テーマ・タイプのグラフは、該当項目が入力されているレコードのみを集計します。</li>
-      <li>賞の内訳は賞名の文字列から金賞級・銀賞級・銅賞級・特別賞等に機械的に分類した参考値です。公式の賞位体系そのものではありません。</li>
-    </ul>
-    <p class="chart-note" id="chart-status" role="status">グラフデータを読み込む準備ができています。</p>
-  </div>
-</section>
+
 
 <footer>bonsai/udc-analysis — オープン民謡の配下の分析 repo</footer>
 </div>
@@ -648,7 +650,7 @@ buttons.forEach(function(b){ b.addEventListener('click', function(){ activate(b)
 // グラフタブを開いたときに JSON から描画
 
 // URL ハッシュ（#about / #analysis / #easy / #cases / #minyo / #join）で初期タブを選べるようにする
-var map = { '#about':0, '#analysis':1, '#easy':2, '#cases':3, '#minyo':4, '#join':5, '#charts':6,
+var map = { '#about':0, '#analysis':1, '#charts':2, '#easy':3, '#cases':4, '#minyo':5, '#join':6,
 '#data':3};
 if (location.hash in map) activate(buttons[map[location.hash]]);
 </script>
