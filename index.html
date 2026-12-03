@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>udc-analysis — UDC受賞作の分析と共同研究者募集</title>
+<title>udc-analysis — UDCの概要と受賞作分析、オープン民謡</title>
 <style>
   :root{
     --ink:#22271f; --paper:#f7f5ee; --card:#fffdf6; --line:#d8d2c0;
@@ -21,7 +21,7 @@
   nav.tabs button{
     appearance:none;border:1.5px solid var(--accent);background:transparent;color:var(--accent);
     font:inherit;font-size:15px;font-weight:700;letter-spacing:.05em;
-    padding:9px 22px;border-radius:999px;cursor:pointer}
+    padding:9px 20px;border-radius:999px;cursor:pointer}
   nav.tabs button[aria-selected="true"]{background:var(--accent);color:#fff}
   nav.tabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   section.panel{display:none}
@@ -44,6 +44,16 @@
   .mail{font-size:17px;font-weight:700;background:var(--accent-soft);
     border-radius:8px;padding:14px 16px;text-align:center;letter-spacing:.03em}
   .note{font-size:13.5px;color:var(--muted)}
+  .badge{display:inline-block;background:var(--accent-soft);border-radius:6px;
+    padding:0 8px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .badge.gold{background:#f3e3b3}
+  .case{border-top:1px solid var(--line);padding:9px 2px}
+  .case .ttl{font-weight:700}
+  .case .meta{color:var(--muted);font-size:13px}
+  .years{line-height:2.1}
+  .years a{margin-right:10px;white-space:nowrap}
+  .easy p,.easy li{font-size:15.5px}
+  .easy .big{font-size:19px;font-weight:700;color:var(--accent)}
   footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px}
 </style>
 </head>
@@ -51,18 +61,74 @@
 <div class="wrap">
   <header>
     <h1>udc-analysis</h1>
-    <div class="sub">URBAN DATA CHALLENGE — AWARD ANALYSIS</div>
-    <p class="lead">アーバンデータチャレンジ（UDC）受賞作の分析を、毎年作り直して積む場所。受賞の力学という「外の環境」を読み解き、企画の判断材料にする。共通理念は「データをつくる」から「データで人が動く」へ。</p>
+    <div class="sub">URBAN DATA CHALLENGE — CONTEST &amp; AWARD ANALYSIS</div>
+    <p class="lead">アーバンデータチャレンジ（UDC）のコンテスト自体の概要と、受賞作の分析（2015–2025）を積む場所。受賞の力学という「外の環境」を読み解き、UDC2026 応募プロジェクト「オープン民謡」の企画の判断材料にする。共通理念は「データをつくる」から「データで人が動く」へ。</p>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="ページ切替">
-    <button role="tab" id="tab-btn-analysis" aria-controls="tab-analysis" aria-selected="true">分析</button>
-    <button role="tab" id="tab-btn-data" aria-controls="tab-data" aria-selected="false">データ</button>
+    <button role="tab" id="tab-btn-about" aria-controls="tab-about" aria-selected="true">概要</button>
+    <button role="tab" id="tab-btn-analysis" aria-controls="tab-analysis" aria-selected="false">分析</button>
+    <button role="tab" id="tab-btn-easy" aria-controls="tab-easy" aria-selected="false">やさしい傾向解説</button>
+    <button role="tab" id="tab-btn-cases" aria-controls="tab-cases" aria-selected="false">個別案件</button>
+    <button role="tab" id="tab-btn-minyo" aria-controls="tab-minyo" aria-selected="false">民謡プロジェクト</button>
     <button role="tab" id="tab-btn-join" aria-controls="tab-join" aria-selected="false">共同研究者募集</button>
   </nav>
 
-  <!-- ===== タブ1：分析 ===== -->
-  <section class="panel active" id="tab-analysis" role="tabpanel" aria-labelledby="tab-btn-analysis">
+  <!-- ===== タブ1：概要（コンテスト自体） ===== -->
+  <section class="panel active" id="tab-about" role="tabpanel" aria-labelledby="tab-btn-about">
+    <div class="card">
+      <h2>アーバンデータチャレンジ（UDC）とは</h2>
+      <p>アーバンデータチャレンジ（UDC）は、公式サイト <a href="https://urbandata-challenge.jp/">urbandata-challenge.jp</a> で毎年の審査結果が公開されているコンテストです。このサイト（udc-analysis）は、その審査結果ページに載った<strong>受賞作だけ</strong>を出典として集め、傾向を読み解いています。</p>
+      <div class="nums">
+        <div class="num"><b>2015–2025</b><span>このサイトで扱う期間（11年分）</span></div>
+        <div class="num"><b>298件</b><span>収録した受賞作の総数</span></div>
+        <div class="num"><b>35件</b><span>金賞級（一番上の賞のグループ、11.7%）</span></div>
+      </div>
+      <p>受賞作は、公式の審査結果ページに「部門」「賞」「作品名」「チーム名」などの形で掲載されます。2020年以降の表には、作品ごとの「テーマ」と「タイプ」の公式分類も付いています。</p>
+    </div>
+
+    <div class="card">
+      <h2>部門と賞のかたち</h2>
+      <p>部門の顔ぶれは年によって変わります。この11年分のデータに現れる主な部門は、一般部門（116件と最多）、ビジネス・プロフェッショナル部門、アプリケーション部門、データ部門、アクティビティ部門、アイデア部門、学生奨励賞などです。</p>
+      <p>賞は、金賞・銀賞・銅賞、最優秀賞・優秀賞といった本賞のほかに、特別賞の枠が多くあります。実行委員会特別賞、審査員特別賞、GTFS賞、BODIK賞、自治体名の特別賞（水戸市長特別賞、日野市賞など）といった具合で、後年ほど特別賞の種類が増え、本賞以外にも拾われる経路が広がっています。</p>
+      <h3>テーマの公式分類（2020年以降・10分類）</h3>
+      <p>生活・文化・地域アーカイブ／産業・観光／道路・交通／防犯・防災／まちづくり・都市計画／住宅・土地・公園・公共施設／教育・政治／河川・港湾・上下水道／医療・健康／農業・林業・漁業</p>
+      <h3>タイプの公式分類（4種）</h3>
+      <p>アプリケーション／アクティビティ／データ／アイデア</p>
+    </div>
+
+    <div class="card">
+      <h2>年ごとの審査結果ページ（公式）</h2>
+      <p class="years">
+        <a href="https://urbandata-challenge.jp/2015/prize">2015年</a>
+        <a href="https://urbandata-challenge.jp/2016/udc2016prize">2016年</a>
+        <a href="https://urbandata-challenge.jp/2017/udc2017prize">2017年</a>
+        <a href="https://urbandata-challenge.jp/highlight/udc2018prize">2018年</a>
+        <a href="https://urbandata-challenge.jp/highlight/udc2019prize">2019年</a>
+        <a href="https://urbandata-challenge.jp/news/udc2020prize">2020年</a>
+        <a href="https://urbandata-challenge.jp/news/udc2021prize">2021年</a>
+        <a href="https://urbandata-challenge.jp/news/udc2022prize">2022年</a>
+        <a href="https://urbandata-challenge.jp/news/udc2023prize">2023年</a>
+        <a href="https://urbandata-challenge.jp/news/udc2024prize">2024年</a>
+        <a href="https://urbandata-challenge.jp/news/udc2025prize">2025年</a>
+      </p>
+      <p>個別の受賞作の一覧は「個別案件」タブに、各行からその年の審査結果ページへ飛べます。</p>
+    </div>
+
+    <div class="card">
+      <h2>このサイトの方法と限界</h2>
+      <ul>
+        <li>出典は公式サイト urbandata-challenge.jp の各年審査結果ページのみ。取得と集計は repo の scripts（udc_fetch.py / udc_analyze.py）で行い、再現可能な形で積み直せる。</li>
+        <li>2013・2014年は現行公式サイトに審査結果ページが無く欠落。</li>
+        <li>テーマ・タイプの公式分類は2020年以降の表にのみ存在する（2015–2018年は部門名からタイプのみ復元、2019年は分類なし）。テーマ集計は198件、タイプ集計は243件が母数。</li>
+        <li>2023–2025年の公式表にはチーム名欄が無いため team は空欄。</li>
+        <li>クラスタ抽出はタイトルへのキーワード一致による機械的な分類で、境界事例を含む。件数は傾向把握のための目安。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== タブ2：分析 ===== -->
+  <section class="panel" id="tab-analysis" role="tabpanel" aria-labelledby="tab-btn-analysis">
     <div class="card">
       <h2>規模と推移（2015–2025）</h2>
       <div class="nums">
@@ -104,73 +170,441 @@
     </div>
   </section>
 
-  <!-- ===== タブ2：データ ===== -->
-  <section class="panel" id="tab-data" role="tabpanel" aria-labelledby="tab-btn-data">
+  <!-- ===== タブ3：やさしい傾向解説 ===== -->
+  <section class="panel easy" id="tab-easy" role="tabpanel" aria-labelledby="tab-btn-easy">
     <div class="card">
-      <h2>受賞作品データベース</h2>
-      <div class="nums">
-        <div class="num"><b>298件</b><span>収録レコード</span></div>
-        <div class="num"><b>2015–2025</b><span>対象期間（11年分）</span></div>
-        <div class="num"><b>8項目</b><span>年・部門・賞・テーマ・タイプ・作品名・チーム・出典URL</span></div>
-      </div>
-      <p>出典は公式サイト urbandata-challenge.jp の各年審査結果ページのみ。取得と集計は repo の scripts（udc_fetch.py / udc_analyze.py）で行い、再現可能な形で積み直せる。</p>
-      <h3>データへのリンク</h3>
-      <ul>
-        <li><a href="data/udc_awards.json">udc_awards.json</a>（JSON形式）</li>
-        <li><a href="data/udc_awards.csv">udc_awards.csv</a>（CSV形式）</li>
-        <li><a href="https://github.com/bonsai/udc-analysis">GitHub リポジトリ（bonsai/udc-analysis）</a></li>
-      </ul>
-      <h3>方法と限界</h3>
-      <ul>
-        <li>2013・2014年は現行公式サイトに審査結果ページが無く欠落。</li>
-        <li>テーマ・タイプの公式分類は2020年以降の表にのみ存在する（2015–2018年は部門名からタイプのみ復元、2019年は分類なし）。テーマ集計は198件、タイプ集計は243件が母数。</li>
-        <li>2023–2025年の公式表にはチーム名欄が無いため team は空欄。</li>
-        <li>クラスタ抽出はタイトルへのキーワード一致による機械的な分類で、境界事例を含む。件数は傾向把握のための目安。</li>
-      </ul>
+      <h2>このページについて</h2>
+      <p>このコンテストで賞をとった作品、11年分ぜんぶ（298本）を調べました。その結果を、むずかしい言葉なしで説明するページです。数字は「分析」タブと同じ内容を、やさしく言い直したものです。</p>
+    </div>
+
+    <div class="card">
+      <h2>わかったこと（1）作品の数が増えている</h2>
+      <p><span class="big">2015年は13本 → 2025年は41本。</span>約3倍になりました。参加する人が増えて、コンテストがにぎわってきている、ということです。</p>
+      <p>でも、<span class="big">一番上の賞（金賞クラス）は、10本に1本くらい</span>しか取れません（298本のうち35本）。数が増えたぶん、上の賞は狭き門です。</p>
+    </div>
+
+    <div class="card">
+      <h2>わかったこと（2）「文化と記録」のテーマが強い</h2>
+      <p>テーマ（一番力を入れている題材）で一番多いのは、<span class="big">「生活・文化・地域の記録」</span>で35本。しかも金賞クラスも4本取っています。「文化の話は地味で弱い」のではなく、ちゃんと一番上の賞を取れる本線のテーマです。</p>
+      <p>とくに評価されるのは、<span class="big">「消えてしまうものを記録して残す」作品</span>。たとえば2019年の金賞「石造物3Dアーカイブ」は、地域の石の彫刻などを3Dデータにして残す作品でした。</p>
+    </div>
+
+    <div class="card">
+      <h2>わかったこと（3）アプリが半分、でも「活動」も大事</h2>
+      <p>作品の形で一番多いのは<span class="big">アプリ（111本、約半分）</span>です。でも次に多いのは「アクティビティ＝活動そのもの」（56本）。</p>
+      <p>つまり、<span class="big">アプリを作るだけではなく、地域で実際にやってみる活動</span>も同じくらい評価されています。「作ったもの＋実際の活動」の組み合わせが強い、ということです。</p>
+    </div>
+
+    <div class="card">
+      <h2>わかったこと（4）「見える化」が勝ちパターン</h2>
+      <p>「見える化」とは、<span class="big">見えなかったものを、地図やグラフで見える形にすること</span>。見える化の作品は60本あり、金賞クラスが6本入っています。金賞クラスぜんぶ（35本）のうち6本、つまり<span class="big">金賞の6本に1本くらいは「見える化」の作品</span>です。</p>
+      <p>ゲームの形でも勝てます。ゲーム形式の作品は17本で、金賞クラス2本・銀賞クラス6本。たとえば「岐阜ロゲ」（まちを歩くゲーム）は2022年に金賞を取り、2024年には改良版で銀賞を取りました。<span class="big">観光の作品は、年をまたいで続けて磨くほど強くなる</span>傾向もあります。</p>
+    </div>
+
+    <div class="card">
+      <h2>わかったこと（5）テーマによって「勝ちやすさ」がちがう</h2>
+      <p><span class="big">交通のテーマ</span>は、「本当に役立つ道具」を作ると強く、銀賞以上が約半分（30本中14本、47%）もいます。</p>
+      <p>反対に<span class="big">教育・政治のテーマ</span>は、賞には入りやすいけれど一番上は取りにくい。17本のうち金賞クラスは1本だけでした。「天井が低い」テーマと言えます。</p>
+      <p>ほかにも、特別賞という別の賞の枠が年々増えていて、<span class="big">本賞でなくても拾ってもらえるチャンスが広がって</span>います。</p>
+    </div>
+
+    <div class="card">
+      <h2>まとめ</h2>
+      <p>強かった作品に共通するのは、<span class="big">「データを使って、地域の困りごとや魅力を"見える形"にして、実際に人を動かした」</span>ことです。データを公開して終わり、ではなく、人の気持ちや行動が変わるところまで作った作品が、一番上の賞に届いています。</p>
     </div>
   </section>
 
-  <!-- ===== タブ3：共同研究者募集 ===== -->
-  <section class="panel" id="tab-join" role="tabpanel" aria-labelledby="tab-btn-join">
-    <div class="card">
-      <h2>共同研究者を募集します</h2>
-      <p>アーバンデータチャレンジ（UDC）への応募と、その土台になる研究を一緒に進める仲間を募集します。この repo の受賞作分析（2015–2025・298件）を出発点に、「無いデータを作る」ところから企画を組み立てています。</p>
-      <h3>研究テーマ</h3>
-      <ul>
-        <li>民謡・民踊・盆踊りのオープンデータ化：所在目録の整備と、自治体・保存会へのサーベイ</li>
-        <li>踊りのボーンデータ化：紙の振付図や映像から、踊りをデータとして記録・再構成する手法</li>
-        <li>データで人が動く仕組み：公開で終わらせず、認識と行動の変化につなげる設計（ゲーム・可視化・体験の形）</li>
-        <li>UDC 受賞作の継続分析：毎年の審査結果を DB に足し、受賞の力学を読み続ける</li>
-      </ul>
-      <h3>求めること</h3>
-      <ul>
-        <li>上記のテーマのどれかに興味があること（専門分野は問いません）</li>
-        <li>データ収集・分析、現地調査、制作（アプリ・映像・出版）のいずれかで手を動かせること</li>
-        <li>無理のないペースで継続的に関われること</li>
-      </ul>
-      <h3>応募・連絡方法</h3>
-      <p>連絡は<strong>メールのみ</strong>で受け付けています。自己紹介と、興味のあるテーマ・関わりたいことを書いてお送りください。</p>
-      <p class="mail">連絡先メールアドレス：（掲載準備中）</p>
-      <p class="note">※メールアドレスは確認が取れ次第ここに掲載します。</p>
-    </div>
-  </section>
+<!-- ===== タブ4：個別案件 ===== -->
+<section class="panel" id="tab-cases" role="tabpanel" aria-labelledby="tab-btn-cases">
+<div class="card">
+<h2>受賞作品の一覧（全298件）</h2>
+<p>受賞作データベース（2015–2025・298件）を年ごとに並べた一覧です。各行の「出典」は、その年の公式審査結果ページへのリンクです（作品ごとの個別ページは公式サイトに無いため、出典は年単位のページになります）。</p>
+<h3>データファイル</h3>
+<ul>
+<li><a href="data/udc_awards.json">udc_awards.json</a>（JSON形式・8項目：年・部門・賞・テーマ・タイプ・作品名・チーム・出典URL）</li>
+<li><a href="data/udc_awards.csv">udc_awards.csv</a>（CSV形式）</li>
+<li><a href="https://github.com/bonsai/udc-analysis">GitHub リポジトリ（bonsai/udc-analysis）</a></li>
+</ul>
+      <h3 id="cases-2025">2025年（41件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">ちゅーりんうぉっち</span><br><span class="meta">一般部門 ／ 住宅・土地・公園・公共施設 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">通報しに行っちゃお！言っちゃお！～若者の社会参画の促進～</span><br><span class="meta">一般部門 ／ 住宅・土地・公園・公共施設 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">3D-BW (3D Break-Water Simulator)</span><br><span class="meta">一般部門 ／ 河川・港湾・上下水道 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">クイズでつなぐ石川のまち</span><br><span class="meta">一般部門 ／ 住宅・土地・公園・公共施設 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">遊びを加えた山の危険度認識と豪雨災害に向けた避難意識の向上策</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">Live Shibuya Digital Twin：ライブデータ×3D×VRによる都市状況可視化と生成AIによるリアルタイム世界改変</span><br><span class="meta">一般部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">和算を嗜む ー ダンジョンＲＰＧ</span><br><span class="meta">一般部門 ／ 教育・政治 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">九州元気マップ</span><br><span class="meta">一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">3Dで体験する次世代インフラツーリズムとメンテナンス教育ツール</span><br><span class="meta">一般部門 ／ 河川・港湾・上下水道 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">選挙中じゃないときも、議員の「日々の活動」や「地域の問題や未来についてどう考えているのか」がわかる“さいたまのせいじ（政治）見える化”プロジェクト /</span><br><span class="meta">一般部門 ／ 教育・政治 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">デジタル版「菊池ふるさとかるた」</span><br><span class="meta">一般部門 ／ 教育・政治 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">広島県インフラマネジメント基盤Dobox等で樹園地の持続可能性を考えてみた・・・</span><br><span class="meta">一般部門 ／ 農業・林業・漁業 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">のぼレコ</span><br><span class="meta">一般部門 ／ 医療・健康 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">交通安全オープンデータを活用した総合オンラインマップの構築と事故対策支援への応用</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">迷わないバスナビ</span><br><span class="meta">一般部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">最優秀賞</span> <span class="ttl">～都市居住環境を高速でデジタル化～ 生成AI駆動型三次元建物モデリングシステム</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">災害データ可視化サービス「DP Note」の開発</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 防犯・防災 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">水のみち散策</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 住宅・土地・公園・公共施設 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">特殊橋における3次元モデルを活用した維持管理手法</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">子ども統計教室「まちケア・ステップ」</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 教育・政治 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">実行委員会特別賞</span> <span class="ttl">通報しに行っちゃお！言っちゃお！～若者の社会参画の促進～</span><br><span class="meta">実行委員会特別賞 ／ 住宅・土地・公園・公共施設 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">実行委員会特別賞</span> <span class="ttl">広島県の取組〜2025〜</span><br><span class="meta">実行委員会特別賞 ／ 住宅・土地・公園・公共施設 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">実行委員会特別賞</span> <span class="ttl">飛騨高山をデジタル都市へ～名大生・山高生の観光まちづくりプロジェクト～</span><br><span class="meta">実行委員会特別賞 ／ まちづくり・都市計画 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">視線入力どうぶつクイズゲーム</span><br><span class="meta">学生奨励賞 ／ 教育・政治 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">Poetech太宰府</span><br><span class="meta">学生奨励賞 ／ まちづくり・都市計画 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">ANSHIN JAPAN</span><br><span class="meta">学生奨励賞 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">持続可能な街づくりのための指標とデータ分析基盤の開発</span><br><span class="meta">学生奨励賞 ／ まちづくり・都市計画 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">マイボ</span><br><span class="meta">学生奨励賞 ／ 住宅・土地・公園・公共施設 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">GTFS最優秀賞</span> <span class="ttl">迷わないバスナビ</span><br><span class="meta">GTFS特別賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">GTFS奨励賞</span> <span class="ttl">GTFSを使ったバス停留所案内の多言語対応の推進</span><br><span class="meta">GTFS特別賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK賞</span> <span class="ttl">BODIK / Data Viewer</span><br><span class="meta">BODIK賞 ／ 住宅・土地・公園・公共施設 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK技術賞</span> <span class="ttl">九州元気マップ</span><br><span class="meta">BODIK賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">ノーコード地域アプリ作成プラットフォーム</span><br><span class="meta">BODIK賞 ／ 生活・文化・地域アーカイブ ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会賞</span> <span class="ttl">3D-BW / (3D Break-Water Simulator)</span><br><span class="meta">土木学会賞 ／ 河川・港湾・上下水道 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会賞</span> <span class="ttl">VP Studio</span><br><span class="meta">土木学会賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">JACIC賞 最優秀賞</span> <span class="ttl">4D因果律に基づくインフラ管理システム ～4D Causal Infrastructure Management (4D-CIM)～</span><br><span class="meta">JACIC賞 ／ 道路・交通 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">JACIC賞 優秀賞</span> <span class="ttl">3Dで体験する次世代インフラツーリズムとメンテナンス教育ツール</span><br><span class="meta">JACIC賞 ／ 河川・港湾・上下水道 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">JACIC賞 優秀賞</span> <span class="ttl">「ドローン×AI」によるインフラ維持管理</span><br><span class="meta">JACIC賞 ／ 住宅・土地・公園・公共施設 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">JACIC賞 優秀賞</span> <span class="ttl">AI×市民×行政でつくる次世代インフラ点検アプリ</span><br><span class="meta">JACIC賞 ／ 防犯・防災 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">JACIC賞 優秀賞</span> <span class="ttl">自然言語で検索・診断できる3Dデータのインフラ点検ＤＸ</span><br><span class="meta">JACIC賞 ／ 住宅・土地・公園・公共施設 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <div class="case"><span class="badge">デジタルツイン地域貢献賞</span> <span class="ttl">Live Shibuya Digital Twin：ライブデータ×3D×VRによる都市状況可視化と生成AIによるリアルタイム世界改変</span><br><span class="meta">デジタルツイン地域貢献賞 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2025prize">出典（2025年 審査結果）</a></div>
+      <h3 id="cases-2024">2024年（28件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">ヒヤリハットから作成するバリアフリーマップ</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">名大生・山高生によるデータを利活用した観光まちづくりin飛騨高山</span><br><span class="meta">一般部門 ／ まちづくり・都市計画 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">PhotoBot</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">岐阜ロゲ ver.3</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">プレイ＆サバイブ</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">和光市こどもの居場所オープンデータ</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">デジタル地球儀</span><br><span class="meta">一般部門 ／ 教育・政治 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">人流ハック ～データで遊ぶ都市体験～</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">千葉移住サポートデータ</span><br><span class="meta">一般部門 ／ 住宅・土地・公園・公共施設 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">廃食油回収アプリ「ナビッシュ」の提案 / ～捨てない未来の新エネルギー～</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">地方移住支援アプリ「移住シミュレーション」</span><br><span class="meta">一般部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">広島県におけるデータ利活用の取り組みについて</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">柑橘類産地としての持続性の維持・向上のために － 支援ツールとしての地形データ等を活用した3DWebGIS －</span><br><span class="meta">一般部門 ／ 農業・林業・漁業 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">おでかけ提案アプリ まちマッチング</span><br><span class="meta">一般部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">内水氾濫常襲地における被害予測</span><br><span class="meta">一般部門 ／ 河川・港湾・上下水道 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">「もちコレ」を活用した「お餅トッピングパーティ」の実践</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">ぽいくる（Poicle）</span><br><span class="meta">一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">最優秀賞</span> <span class="ttl">SAGAスマート街なかプロジェクトの議論支援システム群</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">みんなの自主防</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">『インフラすごろく』 〜インフラツーリズムのラストワンマイルを解決して、すごろくをめぐるようにインフラめぐり〜</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">AIを活用した地域資源の発掘と地域助け合いネットワークの構築</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">駅キャラFILES</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">実行委員会特別賞</span> <span class="ttl">玉名未来づくり研究所</span><br><span class="meta">実行委員会特別賞 ／ まちづくり・都市計画 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">ポイバスター / ～ポイ捨てゴミを捕獲して街と一緒にレベルアップ！～</span><br><span class="meta">学生奨励賞 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">埼玉県全域における石橋供養塔のアーカイブ化</span><br><span class="meta">学生奨励賞 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">GTFS賞</span> <span class="ttl">おでかけ提案アプリ まちマッチング</span><br><span class="meta">GTFS賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">GTFS賞</span> <span class="ttl">ぽいくる（Poicle）</span><br><span class="meta">GTFS賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会賞</span> <span class="ttl">ぽいくる（Poicle）</span><br><span class="meta">BODIK賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2024prize">出典（2024年 審査結果）</a></div>
+      <h3 id="cases-2023">2023年（39件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">「Knight モード」で帰らナイト。</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">みんなのトイレマップ</span><br><span class="meta">一般部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">GoVote KAWASAKI ～さそいあって選挙にいこう！～</span><br><span class="meta">一般部門 ／ 教育・政治 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">車窓Grapher</span><br><span class="meta">一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">岐阜ロゲ ver.2</span><br><span class="meta">一般部門 ／ 産業・観光 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">日本全国の町丁目別緑被率オープンデータ</span><br><span class="meta">一般部門 ／ まちづくり・都市計画 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">防災かるたアプリを活用した子供の防災意識改善に関する取り組み</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">HIYAMAP～GISを活用した安心・安全な「まち」づくり～</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">人流データによる地域魅力度可視化システム</span><br><span class="meta">一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">ラーメン食べても罪滅ぼしウォーキング</span><br><span class="meta">一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">桜咲プロジェクト in 奈良</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">Bus TimeTable by Edge Runtime</span><br><span class="meta">一般部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">PLATEAUを利用した名古屋市の犯罪マップと類似領域検索</span><br><span class="meta">一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">石橋供養塔から復元する江戸時代の交通環境 ‐埼玉県坂戸市を事例として‐</span><br><span class="meta">一般部門 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">最優秀賞</span> <span class="ttl">似た境遇のひとり親同士が繋がれ相談し合えるトークアプリ「ペアチル」</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 教育・政治 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">メタ観光</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 産業・観光 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">GTFSデータの整備及び利活用促進のためのツール群の開発</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">地方公共交通の運用の効率測定を自動化するMaaS DXサービス</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">CrossPlatform GISViewer</span><br><span class="meta">ビジネス・プロフェッショナル部門 ／ まちづくり・都市計画 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">実行委員会特別賞</span> <span class="ttl">獣害マップ</span><br><span class="meta">実行委員会特別賞 ／ 農業・林業・漁業 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">実行委員会特別賞</span> <span class="ttl">安芸高田市に人を集めたい！</span><br><span class="meta">実行委員会特別賞 ／ 産業・観光 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">石橋供養塔から復元する江戸時代の交通環境 ‐埼玉県坂戸市を事例として‐</span><br><span class="meta">学生奨励賞 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">読み聞かせナビ</span><br><span class="meta">学生奨励賞 ／ 教育・政治 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">ウィキペディアで地域情報を世界に発信</span><br><span class="meta">学生奨励賞 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">国土交通データプラットフォーム特別賞</span> <span class="ttl">長野県の橋梁GIS</span><br><span class="meta">国土交通データプラットフォーム特別賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">国土交通データプラットフォーム特別賞</span> <span class="ttl">道の駅API</span><br><span class="meta">国土交通データプラットフォーム特別賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">国土交通データプラットフォーム特別賞</span> <span class="ttl">車窓Grapher</span><br><span class="meta">国土交通データプラットフォーム特別賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">国土交通データプラットフォーム特別賞</span> <span class="ttl">PLATEAUを利用した名古屋市の犯罪マップと類似領域検索</span><br><span class="meta">国土交通データプラットフォーム特別賞 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">GBFS特別賞</span> <span class="ttl">エンサイクルペディア</span><br><span class="meta">GBFS特別賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">GTFS賞最優秀賞</span> <span class="ttl">Bus TimeTable by Edge Runtime</span><br><span class="meta">GTFS特別賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">GTFS賞優秀賞</span> <span class="ttl">安芸高田市に人を集めたい！</span><br><span class="meta">GTFS特別賞 ／ 産業・観光 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">GTFS賞優秀賞</span> <span class="ttl">地方公共交通の運用の効率測定を自動化するMaaS DXサービス</span><br><span class="meta">GTFS特別賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">日本全国WiFi探しの旅</span><br><span class="meta">BODIK賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">どこでも使えるWEBスタンプラリー</span><br><span class="meta">BODIK賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">熊本県文化財一覧 地図検索</span><br><span class="meta">BODIK賞 ／ 産業・観光 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">マイ議会 ―地方議会のオープンデータ体験プラットフォーム―</span><br><span class="meta">BODIK賞 ／ 教育・政治 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">玉名市文化財を地図上検索</span><br><span class="meta">BODIK賞 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">地図で見る熊本市校区別世帯数</span><br><span class="meta">BODIK賞 ／ 教育・政治 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <div class="case"><span class="badge">BODIK奨励賞</span> <span class="ttl">オープンデータ検索・取組状況可視化アプリ</span><br><span class="meta">BODIK賞 ／ まちづくり・都市計画 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2023prize">出典（2023年 審査結果）</a></div>
+      <h3 id="cases-2022">2022年（32件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">岐阜ロゲ</span><br><span class="meta">岐阜ロゲ ／ 一般部門 ／ 住宅・土地・公園・公共施設 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">橋梁流失リスクのオープンデータから始める気候変動適応ワークショップ「X-Bridge」</span><br><span class="meta">X-Bridge Project ／ 一般部門 ／ 防犯・防災 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">iPhoneで作るバリアフリーマップ</span><br><span class="meta">田中圭ゼミ ／ 一般部門 ／ 道路・交通 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">メタ巡検ーメタバース上で行う新しいフィールドワークの提案ー</span><br><span class="meta">地理×女子 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">関数創発コミュニティ『かんすうや』</span><br><span class="meta">かんすうや ／ 一般部門 ／ 教育・政治 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">鬼死骸村絵図デジタルマップ</span><br><span class="meta">鬼死骸村探検隊 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">防災アプリ「SHS災害.info」の開発</span><br><span class="meta">佐土原高校 情報技術部 ／ 一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">自治会活動のデジタル化～自治会をハックしよう～</span><br><span class="meta">Code for Muroran ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">激アツ！昆虫マップ</span><br><span class="meta">チーム 激アツ ／ 一般部門 ／ 住宅・土地・公園・公共施設 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">ランダムな言葉でめぐる謎解き公園探索</span><br><span class="meta">横井武志 ／ 一般部門 ／ 住宅・土地・公園・公共施設 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">インタラクティブなデジタルサイネージ Act-is</span><br><span class="meta">広田 椋祐 ／ 一般部門 ／ 産業・観光 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">座標とれ～る</span><br><span class="meta">新・平岡 ／ 一般部門 ／ 住宅・土地・公園・公共施設 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">Linked Data API Navi</span><br><span class="meta">uedayou ／ 一般部門 ／ 住宅・土地・公園・公共施設 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">子ども達とふるさとへの愛着を育てる「くさつお宝マップ」</span><br><span class="meta">草津おみやげラボ情報部 ／ 一般部門 ／ 住宅・土地・公園・公共施設 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">豊山町における介護予防を目的としたデータの収集・活用</span><br><span class="meta">名古屋大学健康長寿グループ ／ 一般部門 ／ 医療・健康 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">最優秀賞</span> <span class="ttl">観光DX推進2022 in 飛騨高山</span><br><span class="meta">チームそしゃそやぞ ／ ビジネス・プロフェッショナル部門 ／ 産業・観光 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">みんなが使える、パッとわかる オープンデータ活用プラットフォーム Class Studio</span><br><span class="meta">鈴鹿 守俊 ／ ビジネス・プロフェッショナル部門 ／ 住宅・土地・公園・公共施設 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">インフラ構造物の工事/業務/点検結果などの情報を3D管理するアプリケーション</span><br><span class="meta">富士通株式会社 社会システム事業本部 ／ ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">浸水想定区域における道路維持管理計画の策定支援</span><br><span class="meta">パシフィックコンサルタンツ株式会社/株式会社三英技研 ／ ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">PLATEAU YOKOHAMA タンジブルインタフェース</span><br><span class="meta">PLATEAU YOKOHAMA Project ／ ビジネス・プロフェッショナル部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">規制緩和によるドローン到達可能エリアシミュレーションマップ</span><br><span class="meta">田村俊太朗 ／ 一般部門 ／ 道路・交通 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">商店街イベント応援プロジェクトと店舗オープンデータの活用</span><br><span class="meta">神島高校「神島屋」 ／ 一般部門 ／ まちづくり・都市計画 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">国土交通データチャレンジ特別賞</span> <span class="ttl">ハザードマップゲーム（遊ぶハザードマップ）</span><br><span class="meta">ディレクティングマップ ／ 一般部門 ／ 防犯・防災 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">国土交通データチャレンジ特別賞</span> <span class="ttl">インフラ構造物の工事/業務/点検結果などの情報を3D管理するアプリケーション</span><br><span class="meta">富士通株式会社 社会システム事業本部 ／ ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">国土交通データチャレンジ特別賞</span> <span class="ttl">浸水想定区域における道路維持管理計画の策定支援</span><br><span class="meta">パシフィックコンサルタンツ株式会社/株式会社三英技研 ／ ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会インフラデータチャレンジ賞</span> <span class="ttl">耳で聞く水害ハザードマップ</span><br><span class="meta">長田英幸 ／ 一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会インフラデータチャレンジ賞</span> <span class="ttl">橋梁流失リスクのオープンデータから始める気候変動適応ワークショップ「X-Bridge」</span><br><span class="meta">X-Bridge Project ／ 一般部門 ／ 防犯・防災 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会インフラデータチャレンジ賞</span> <span class="ttl">看護学生がつくるバリアフリーの3Dタウン</span><br><span class="meta">ミッションタウン3D化チーム ／ 一般部門 ／ 医療・健康 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">自治会活動のデジタル化～自治会をハックしよう～</span><br><span class="meta">Code for Muroran ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">ねこにげ～ペットと避難できる避難所マップ～</span><br><span class="meta">チームnekonige? ／ 一般部門 ／ 住宅・土地・公園・公共施設 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">鯉のテーマパーク「鯉っちゃう？」</span><br><span class="meta">鯉っちゃう？制作委員会 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <div class="case"><span class="badge">国立国会図書館特別賞</span> <span class="ttl">関数創発コミュニティ『かんすうや』</span><br><span class="meta">かんすうや ／ 一般部門 ／ 教育・政治 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2022prize">出典（2022年 審査結果）</a></div>
+      <h3 id="cases-2021">2021年（27件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">ＡＥＤシートとＡＥＤ設置場所のオープンデータ化</span><br><span class="meta">UDC和歌山実行委員会 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">由来のわかる地名カルタ「言の場」</span><br><span class="meta">青島英和 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">未来を創る教育DX</span><br><span class="meta">ジオネクスト ／ 一般部門 ／ 教育・政治 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">龍野高校周辺の内水氾濫ハザードマップ</span><br><span class="meta">TTN75 ／ 一般部門 ／ 防犯・防災 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">地域交通・観光活性化を目的とした謎解きゲームアプリ「船内脱出ゲーム なぞなぞクジラと不思議な船」</span><br><span class="meta">チームうみねこパン ／ 一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">佐賀水歴史マップ</span><br><span class="meta">チーム水歴史 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">Sake Analyzer</span><br><span class="meta">日本酒Lovers ／ 一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">室蘭時層写真プロジェクト</span><br><span class="meta">Code for Muroran ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">シビックテック井戸端キャスト</span><br><span class="meta">Cキャス ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">カーネル密度推定を利用した愛知県・犯罪ヒートマップ</span><br><span class="meta">椙山女学園大学 ／ 一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">GakutoBeat</span><br><span class="meta">すがけん2021 ／ 一般部門 ／ 医療・健康 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">新潟市道路網-POIグラフデータ</span><br><span class="meta">鈴木 源吾 ／ 一般部門 ／ 道路・交通 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">インターネット不要！どこでもオフライン地図サーバ</span><br><span class="meta">チーム青学 ／ 一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">定年退職後のセカンドライフ適正診断ツール「人生これから診断」はたらく・学ぶ・たのしむ さいたま市編の開発</span><br><span class="meta">シビックテックさいたま ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">バスあと何分ミニサイネージ</span><br><span class="meta">がちもとさん ／ 一般部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">最優秀賞</span> <span class="ttl">Arakawa Digital Twin Online -荒川３Ｄ河川管内図 河川管理情報プラットフォームの構築-</span><br><span class="meta">国土交通省関東地方整備局荒川下流河川事務所 ／ ビジネス・プロフェッショナル部門 ／ 河川・港湾・上下水道 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">高山市におけるAIカメラを活用したデータ収集と地域での活用に向けて</span><br><span class="meta">名古屋大学 安田・遠藤・浦田研究室 ／ ビジネス・プロフェッショナル部門 ／ 産業・観光 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">位置情報ベースのタスク管理ツール LOBSTA で防災施設の点検・報告作業をデジタル化</span><br><span class="meta">LOBSTA ／ ビジネス・プロフェッショナル部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">Urban Pulse – pg_scheduleserv によるスマートシティ向けスケジュールエンジン</span><br><span class="meta">pgRouting Team ／ ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">伝統産業ｘＩＴで美濃焼の地域ブランディングを推進する活動</span><br><span class="meta">CODE for GIFU ／ ビジネス・プロフェッショナル部門 ／ 産業・観光 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">バスあと何分ミニサイネージ</span><br><span class="meta">がちもとさん ／ オープンガバメント推進協議会特別賞 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">室蘭時層写真プロジェクト</span><br><span class="meta">Code for Muroran ／ オープンガバメント推進協議会特別賞 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">地域交通・観光活性化を目的とした謎解きゲームアプリ「船内脱出ゲーム なぞなぞクジラと不思議な船」</span><br><span class="meta">チームうみねこぱん ／ オープンガバメント推進協議会特別賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">道路名別高速道路路線データ</span><br><span class="meta">林由翔 ／ 土木学会インフラデータチャレンジ賞 ／ 道路・交通 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">防災道の駅オープンデータ</span><br><span class="meta">中国地域防災道の駅オープンデータ推進プロジェクトチーム ／ 土木学会インフラデータチャレンジ賞 ／ 防犯・防災 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">“間抜け”定期を使って！会おう！マップ</span><br><span class="meta">“間抜け”撲滅チーム ／ 土木学会インフラデータチャレンジ賞 ／ 道路・交通 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">被災状況早期検知システム</span><br><span class="meta">レジリエンスドローン ／ 土木学会インフラデータチャレンジ賞 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2021prize">出典（2021年 審査結果）</a></div>
+      <h3 id="cases-2020">2020年（31件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">ガタリコ</span><br><span class="meta">チーム ガタリコ ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">#すそのんエール飯ドライブスルー弁当市場 在庫お知らせサービス</span><br><span class="meta">Code for SUSONO ／ 一般部門 ／ 産業・観光 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">ミュージカルとデータでまちの魅力発信！「川崎シビックプライド」</span><br><span class="meta">オープン川崎/Code for Kawasaki ／ 一般部門 ／ 産業・観光 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">東広島テイクアウトマップアプリ</span><br><span class="meta">東広島テイクアウトプロジェクト（学生団体） ／ 一般部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">空き地活用戦略本部</span><br><span class="meta">TAKETA空き地戦略本部 ／ 一般部門 ／ まちづくり・都市計画 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">迷わず乗れるもん</span><br><span class="meta">チームJin ／ 一般部門 ／ 道路・交通 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">防災INSIGHT</span><br><span class="meta">斎藤仁志 ／ 一般部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">自転車とローカル線のつながり</span><br><span class="meta">ツナガルドボク ／ 一般部門 ／ 道路・交通 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">食べてみりん</span><br><span class="meta">食べてみりんプロジェクト ／ 一般部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">みんなの名前オープンにします。IPAmj, LibreOffice, and…</span><br><span class="meta">目黒純 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">富山県公認新型コロナウイルス感染症対策サイト</span><br><span class="meta">寺田一世 ／ 一般部門 ／ 医療・健康 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">CivicTech俯瞰図鑑</span><br><span class="meta">俯瞰図鑑ズ ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">静岡県 富士山南東部/伊豆東部 点群3DTilesデータ</span><br><span class="meta">柳下大 ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">senQyouプロジェクト</span><br><span class="meta">senQyou ／ 一般部門 ／ 教育・政治 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">QGISを用いた地域課題の見える化</span><br><span class="meta">青葉区オープンデータPJ ／ 一般部門 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">最優秀賞</span> <span class="ttl">道路の三次元点群データ配信基盤</span><br><span class="meta">インディゴ・ラボチーム ／ ビジネス・プロフェッショナル部門 ／ 道路・交通 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">釣りドコ</span><br><span class="meta">TEAM釣りドコ ／ ビジネス・プロフェッショナル部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">「子どもとお出かけ情報サイトいこーよ」で地域の魅力再発見</span><br><span class="meta">アクトインディ株式会社 ／ ビジネス・プロフェッショナル部門 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">マルチプラットフォーム対応の応急危険度判定支援ツール</span><br><span class="meta">ESRIジャパン株式会社 ／ ビジネス・プロフェッショナル部門 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">優秀賞</span> <span class="ttl">触れる暑熱環境シミュレーション</span><br><span class="meta">SORAプロジェクト ／ ビジネス・プロフェッショナル部門 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">PETS×LINE Botで遊んじゃおう！学んじゃおう！</span><br><span class="meta">チーム ハルアオ ／ 実行委員会特別賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">1ｍメッシュ標高データの可視化～龍野高校グラウンドを例に～</span><br><span class="meta">龍野高校・課題研究 地理班 ／ 実行委員会特別賞 ／ 住宅・土地・公園・公共施設 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">Kidsプログラミングで、初めてのオープンデータ活用</span><br><span class="meta">伊牟田雅子 ／ 実行委員会特別賞 ／ 教育・政治 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">課題解決の課題解決</span><br><span class="meta">SIDG(Social Innovation Design Group) ／ 実行委員会特別賞 ／ 生活・文化・地域アーカイブ ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">岐阜県版新型コロナウイルス対策サイト</span><br><span class="meta">CODE for GIFU ／ 実行委員会特別賞 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">『アーバンデータチャレンジ2021』の応募件数を２倍にするためのアイデア</span><br><span class="meta">太田一穂 ／ 実行委員会特別賞 ／ 教育・政治 ／ アイデア</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">江東5区の最寄り避難施設データ</span><br><span class="meta">小川大智 ／ 実行委員会特別賞 ／ 防犯・防災 ／ データ</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">「子どもとお出かけ情報サイトいこーよ」で地域の魅力再発見</span><br><span class="meta">アクトインディ株式会社 ／ オープンガバメント推進協議会特別賞 ／ 産業・観光 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">防災INSIGHT</span><br><span class="meta">斎藤 仁志 ／ オープンガバメント推進協議会特別賞 ／ 防犯・防災 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">食べてみりん</span><br><span class="meta">食べてみりんプロジェクト ／ オープンガバメント推進協議会特別賞 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <div class="case"><span class="badge">特別賞</span> <span class="ttl">OwnTwin</span><br><span class="meta">小関健太郎 ／ 土木学会インフラデータチャレンジ賞 ／ まちづくり・都市計画 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/news/udc2020prize">出典（2020年 審査結果）</a></div>
+      <h3 id="cases-2019">2019年（25件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">石造物3Dアーカイブ</span><br><span class="meta">石造物3Dアーカイブプロジェクト ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">不審者・治安情報サービス「ガッコム安全ナビ」</span><br><span class="meta">株式会社ガッコム ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">OTTOP</span><br><span class="meta">OTTOP Community ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">船内脱出ゲーム〜船長からの挑戦状〜</span><br><span class="meta">うみねこパン ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">すその阿波踊り「にわか連」可視化サービス”にわかにGO”</span><br><span class="meta">Code for SUSONO ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">小城藩日記プロジェクト</span><br><span class="meta">吉賀夏子 ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">おにどこデータソン</span><br><span class="meta">Code for MIKAWA with おにどこ実行委員会 ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">グラウンドデータの整備とオープンデータ化の取り組み</span><br><span class="meta">兵庫県グラウンドデータ活用推進チーム ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">ロジねこ</span><br><span class="meta">ROJINECO PROJECT ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">「まびケア」のその後：「まちケア」と防災に役立つデータセット公開</span><br><span class="meta">「まびケア」運用チーム ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">自転車事故を無くしたいっ！Bicycle Scouter</span><br><span class="meta">Code for AICHI ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">プライバシに配慮した人流センサシステムの開発</span><br><span class="meta">一関高専 藤原研究室Bチーム ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">地域の課題をみつけだす 財政状況資料集Viewer</span><br><span class="meta">澁谷英樹 ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">各駅昼間運行本数データ</span><br><span class="meta">西沢明 ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">川崎シビックパワーバトル2019</span><br><span class="meta">オープン川崎 ／ 一般部門</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">船内脱出ゲーム〜船長からの挑戦状〜</span><br><span class="meta">うみねこパン ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">「まびケア」のその後：「まちケア」と防災に役立つデータセット公開</span><br><span class="meta">「まびケア」運用チーム ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">小城藩日記プロジェクト</span><br><span class="meta">吉賀夏子 ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">国立国会図書館特別賞</span> <span class="ttl">あっちこっち れはっち！</span><br><span class="meta">ちーむれはっち ／ 国立国会図書館特別賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">金沢市特別賞</span> <span class="ttl">意義あり！</span><br><span class="meta">UDC石川投票率向上委員会 ／ 金沢市特別賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">審査員特別賞</span> <span class="ttl">かぜおけ！</span><br><span class="meta">わらしべーs（aga） ／ 審査員特別賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">審査員特別賞</span> <span class="ttl">洋ナシ画像のオープンデータ化～外観検査⾃動化を⽬指して～</span><br><span class="meta">スマートライフ ／ 審査員特別賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">審査員特別賞</span> <span class="ttl">写真オープンデータ公開に向けて</span><br><span class="meta">名古屋大学 安田・遠藤・浦田研究室 画像オープンデータ推進チーム ／ 審査員特別賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">審査員特別賞</span> <span class="ttl">Kingyo AI Navi（LINE版）</span><br><span class="meta">金魚愛[AI]育成プロジェクトチーム ／ 審査員特別賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <div class="case"><span class="badge">審査員特別賞</span> <span class="ttl">いきいきの輪</span><br><span class="meta">いきいき行動for生駒 ／ 審査員特別賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2019prize">出典（2019年 審査結果）</a></div>
+      <h3 id="cases-2018">2018年（19件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">トータル金魚ナビゲーション「Kingyo AI Navi」</span><br><span class="meta">Code for Yamatokoriyama 金魚愛[AI]育成プロジェクトチーム ／ アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">グッバイ野良猫、ハロー地域猫</span><br><span class="meta">木村 悦子 ／ アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">バスストップ～乗り降りお知らせアプリ～</span><br><span class="meta">Code for Saga はなせばわかる ／ アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">これからの「まびケア」に向けた避難所周辺施設情報</span><br><span class="meta">まびケア運用チーム ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">都道府県議会会議録検索システム「ぎ～みる」</span><br><span class="meta">ぎ〜みる ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">国道・県道の構造的地理空間データ</span><br><span class="meta">– ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">安来市のオープンデータを活用して地域課題を研究する高校生の取り組み</span><br><span class="meta">能義坂（のきさか）７＋３ ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">防災啓発アプリ オープンデータで自助の意識を高めよう</span><br><span class="meta">名古屋大学 安田・遠藤・浦田研究室 ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">隣のおじいちゃんが逃げ遅れないために僕ができること 〜防災情報スピーカ〜</span><br><span class="meta">おじいちゃん逃げて ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">神エクセル解決アプリ「Excel→CSV」 単なる変換に非ず。オープンデータを促進し業務革新に誘う導火線ツール</span><br><span class="meta">長野大学前川道博ゼミ ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">とれくるPON 福井県嶺南観光アプリ</span><br><span class="meta">チームふくいデータチャレンジ ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">議会を見える化するプロジェクト「議会マイニング」</span><br><span class="meta">議会マイニング ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">隣のおじいちゃんが逃げ遅れないために僕ができること 〜防災情報スピーカ〜</span><br><span class="meta">おじいちゃん逃げて ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">バスストップ～乗り降りお知らせアプリ～</span><br><span class="meta">Code for Saga はなせばわかる ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">これからの「まびケア」に向けた避難所周辺施設情報</span><br><span class="meta">まびケア運用チーム ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">鉄道地質 with 避難場所</span><br><span class="meta">– ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">みにばす旅</span><br><span class="meta">ネットワーク演習2018A班 ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">将来の日野市を想像・創造していく</span><br><span class="meta">ネットワーク演習2018B班 ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">Wikiplate</span><br><span class="meta">– ／ 学生奨励賞</span> <a href="https://urbandata-challenge.jp/highlight/udc2018prize">出典（2018年 審査結果）</a></div>
+      <h3 id="cases-2017">2017年（21件）</h3>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">詳細トイレ情報</span><br><span class="meta">お出かけお助けたい ／ アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">POSTi</span><br><span class="meta">POSTi 推進チーム ／ アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">全天球カメラによる歩道現況調査</span><br><span class="meta">目黒純 ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">衆議院小選挙区ポリゴンデータ及び国勢調査小選挙区集計データ</span><br><span class="meta">西沢明 ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">Ubiquitous Surveying ~暮らしを支える公共測量~</span><br><span class="meta">横澤直人 ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">code for kohoku 子どものためのマップ</span><br><span class="meta">code for kohoku ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">とよのいいとこマップを広めたい</span><br><span class="meta">豊野地区住民自治協議会 マップづくりの会 ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">ちば保育園マップ</span><br><span class="meta">Code for Chiba パパママ部 ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">「互助」×「ＩＣＴ技術」を活用した「みまもりあいプロジェクト」</span><br><span class="meta">みまもりあいプロジェクト ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">めくるんの交通安全・日めくるん</span><br><span class="meta">チーム「めくるん」 ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">御願マイスター</span><br><span class="meta">御願マイスター ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">生駒市特別賞</span> <span class="ttl">自治体ポータルにイコマッシュ！</span><br><span class="meta">生駒戦隊カエルンジャー ／ 生駒市特別賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">日野市地域防犯ARアプリ</span><br><span class="meta">伊藤一樹 ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">VALON</span><br><span class="meta">水落陸人 ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">トイレビュー</span><br><span class="meta">あおあや ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">ちば保育園マップ</span><br><span class="meta">Code for Chiba パパママ部 ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">室蘭百名坂</span><br><span class="meta">日鋼情報システム ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">「互助」×「ＩＣＴ技術」を活用した「みまもりあいプロジェクト」</span><br><span class="meta">みまもりあいプロジェクト ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会土木情報学特別賞</span> <span class="ttl">標準的なバス情報フォーマット作成ツール</span><br><span class="meta">西沢明 ／ 土木学会土木情報学特別賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">実行委員会特別賞</span> <span class="ttl">標準的なバス情報フォーマット作成ツール</span><br><span class="meta">西沢明 ／ 実行委員会特別賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">wikiコンシェルジュfor岡山</span><br><span class="meta">チームcradle ／ 学生奨励賞</span> <a href="https://urbandata-challenge.jp/2017/udc2017prize">出典（2017年 審査結果）</a></div>
+      <h3 id="cases-2016">2016年（22件）</h3>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">Lightweight Road Manager</span><br><span class="meta">前田紘弥（Bootcampers） ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">オガルコ</span><br><span class="meta">山形巧哉（ハウモリ） ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">土地スカウター</span><br><span class="meta">宮内はじめ（フリーザ一味） ／ アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">のとノットアローン</span><br><span class="meta">坂井理笑（コード・フォー・カナザワ プロジェクトNNA！） ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">インバウンド向け観光アプリAfter Fiver</span><br><span class="meta">古崎晃司（AfterFiver開発Team） ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">MyCityForecastを活用したシミュレーションワークショップ</span><br><span class="meta">松本 八治（Code for Nanto） ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">wikipedia TOWN in school</span><br><span class="meta">諸田和幸（高遠ぶらり×高遠高校） ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">“地図を使った地域づくり”のすすめ with オープンマップ＠山口市</span><br><span class="meta">柳登志郎（『オープンマップ＠山口市』利活用推進チーム） ／ アクティビティ部門 ／ アクティビティ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">パーソナルデータからオープンデータへ ～住民基本台帳を匿名加工しオープンデータに！！～</span><br><span class="meta">伊藤文徳（会津若松市市民課） ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">地方議会議事録検索 議事ロックス</span><br><span class="meta">小田恭央 ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">観光客向けの京都らしいデータ・セット</span><br><span class="meta">坂ノ下 勝幸 ／ データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">PCDB</span><br><span class="meta">亀山豪大（ASH） ／ アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">生存確率</span><br><span class="meta">山本 雄一（Probability of survival） ／ アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">子育てイベントカレンダー「ぽかぽか」日野市版</span><br><span class="meta">学生奨励賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">学生奨励賞</span> <span class="ttl">写真からどこ行くの？</span><br><span class="meta">学生奨励賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">写真からどこ行くの？</span><br><span class="meta">藤田紗雪 ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">Lightweight Road Manager</span><br><span class="meta">前田紘弥（Bootcampers） ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">coco.ne</span><br><span class="meta">大野祐一（BOUSE） ／ オープンガバメント推進協議会賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">土木学会土木情報学特別賞</span> <span class="ttl">PCDB</span><br><span class="meta">土木学会土木情報学特別賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">子育てイベントカレンダー「ぽかぽか」日野市版</span><br><span class="meta">秦那実（首都大学東京) ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">My 防災ノート</span><br><span class="meta">佐野大河・木村汐里（首都大学東京） ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">Oya talk</span><br><span class="meta">進路を親と話さなかった芸人 ／ 日野市賞</span> <a href="https://urbandata-challenge.jp/2016/udc2016prize">出典（2016年 審査結果）</a></div>
+      <h3 id="cases-2015">2015年（13件）</h3>
+      <div class="case"><span class="badge">水戸市長特別賞</span> <span class="ttl">そなえど</span><br><span class="meta">アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">水戸市長特別賞</span> <span class="ttl">高精度エリアレポーティングサービスSpaada</span><br><span class="meta">アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">静岡市特別賞</span> <span class="ttl">しずみち探検隊</span><br><span class="meta">静岡市特別賞</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">UDC2015学生奨励賞</span> <span class="ttl">松江データ歴史クイズマップ</span><br><span class="meta">UDC2015学生奨励賞</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">ソリューション部門賞</span> <span class="ttl">写真で紐解くたまがわ</span><br><span class="meta">ソリューション部門賞</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">ソリューション部門賞</span> <span class="ttl">会津若松市空間位置情報付き写真データの整備と普及</span><br><span class="meta">ソリューション部門賞</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">Tenbin</span><br><span class="meta">アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">陣痛ダイアリーによる男女共同参画社会を目指すKODOプロジェクト</span><br><span class="meta">アイデア部門 ／ アイデア</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">さすけね降雪情報登録システム</span><br><span class="meta">データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">交通量計測器TRAPO</span><br><span class="meta">データ部門 ／ データ</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">銅賞</span> <span class="ttl">マプコXD</span><br><span class="meta">アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge">銀賞</span> <span class="ttl">大津祭曳山ストーリーテラー</span><br><span class="meta">アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+      <div class="case"><span class="badge gold">金賞</span> <span class="ttl">北海道統計データ閲覧ツール Seseki</span><br><span class="meta">アプリケーション部門 ／ アプリケーション</span> <a href="https://urbandata-challenge.jp/2015/prize">出典（2015年 審査結果）</a></div>
+</div>
+</section>
 
-  <footer>bonsai/udc-analysis — オープン民謡の配下の分析 repo</footer>
+<!-- ===== タブ5：民謡プロジェクト ===== -->
+<section class="panel" id="tab-minyo" role="tabpanel" aria-labelledby="tab-btn-minyo">
+<div class="card">
+<h2>オープン民謡 ― UDC2026 応募プロジェクト</h2>
+<p><strong>オープン民謡</strong>（副題：オープンミンヨウコトハジメ）。キャッチコピーは「盆からボーン、ボーンから盆」。アーバンデータチャレンジ2026（UDC2026）への応募プロジェクトで、この udc-analysis（受賞の力学という「外の環境」の分析）が企画の判断材料になっています。本応募の締切は 2026年12月27日です。</p>
+<h3>課題 ― 使えるデータが、無い</h3>
+<p>対象は、民謡の歌と踊り ― 民謡・民踊・民舞、そして盆踊りと祭りです。担い手の高齢化で後継者が不足し、継承を支えるはずの記録データも、使える形では存在しません。音源の所蔵はあってもオープンデータになっておらず、振付図は紙のまま各地に眠り、踊りの動きそのものを表すデータ（ボーン＝骨の動きのデータ）は皆無。「どこに何があるか」という所在情報すらまとまっていません。</p>
+<h3>提案 ― 無いデータを作る</h3>
+<ul>
+<li><strong>柱1：所在目録を作る</strong> ― 自治体・図書館にアンケートを行い、「民謡・盆踊りのデータが、どこに、どんな形であるか（あるいは無いか）」を集めて公開する。回答の有無も含めて記録し、自治体ごとの取り組み評価にもつなぐ。</li>
+<li><strong>柱2：踊りをボーンデータ化する</strong> ― 作戦A「映像 → ボーン」（踊りの映像から骨の動きを抽出）と、作戦B「紙 → ボーン」（紙の振付図を読み取りボーンデータに変換）の二つの入り口で、踊りをデータとして記録・再構成する。</li>
+<li><strong>柱3：評価につなぐ</strong> ― アンケート結果を、自治体の文化行政を考える材料（自治体の成績表）として連結する。</li>
+</ul>
+<h3>実証 ― 海南小唄で、すでに作れた</h3>
+<p>和歌山県海南市の「海南小唄」では、紙の振付図から17手順すべてのボーン化に成功し、棒人形 → アバター → 猫キャラクターが同じ振付で踊る3段階の動画まで通しで実証済みです。「紙 → ボーン → 踊る姿」が実際に作れることを示しました。</p>
+<h3>リンク</h3>
+<ul>
+<li>ハブ（プロジェクトの正本）：<a href="https://github.com/bonsai/open-minyo">bonsai/open-minyo（GitHub）</a></li>
+<li>提案書：<a href="https://github.com/bonsai/open-minyo/blob/main/docs/proposal.md">docs/proposal.md</a>／コンセプト：<a href="https://github.com/bonsai/open-minyo/blob/main/docs/concept.md">docs/concept.md</a></li>
+<li>民謡レーダー（全国展開のレーダーアプリ）：<a href="https://bonsai.github.io/minyo-radar/">bonsai.github.io/minyo-radar</a></li>
+<li>スカウター「迷っていいとも！」（街道民謡の音声ナビ）：<a href="https://bonsai.github.io/kaidou-minyou/voice-navi.html">bonsai.github.io/kaidou-minyou/voice-navi.html</a></li>
+<li>曲と動き（全国制覇・ボーンデータ）：<a href="https://github.com/bonsai/zenkoku-seiha">bonsai/zenkoku-seiha（GitHub）</a></li>
+</ul>
+</div>
+</section>
+
+<!-- ===== タブ6：共同研究者募集 ===== -->
+<section class="panel" id="tab-join" role="tabpanel" aria-labelledby="tab-btn-join">
+<div class="card">
+<h2>共同研究者を募集します</h2>
+<p>アーバンデータチャレンジ（UDC）への応募と、その土台になる研究を一緒に進める仲間を募集します。この repo の受賞作分析（2015–2025・298件）を出発点に、「無いデータを作る」ところから企画を組み立てています。</p>
+<h3>研究テーマ</h3>
+<ul>
+<li>民謡・民踊・盆踊りのオープンデータ化：所在目録の整備と、自治体・保存会へのサーベイ</li>
+<li>踊りのボーンデータ化：紙の振付図や映像から、踊りをデータとして記録・再構成する手法</li>
+<li>データで人が動く仕組み：公開で終わらせず、認識と行動の変化につなげる設計（ゲーム・可視化・体験の形）</li>
+<li>UDC 受賞作の継続分析：毎年の審査結果を DB に足し、受賞の力学を読み続ける</li>
+</ul>
+<h3>求めること</h3>
+<ul>
+<li>上記のテーマのどれかに興味があること（専門分野は問いません）</li>
+<li>データ収集・分析、現地調査、制作（アプリ・映像・出版）のいずれかで手を動かせること</li>
+<li>無理のないペースで継続的に関われること</li>
+</ul>
+<h3>応募・連絡方法</h3>
+<p>連絡は<strong>メールのみ</strong>で受け付けています。自己紹介と、興味のあるテーマ・関わりたいことを書いてお送りください。</p>
+<p class="mail">連絡先メールアドレス：（掲載準備中）</p>
+<p class="note">※メールアドレスは確認が取れ次第ここに掲載します。</p>
+</div>
+</section>
+
+<footer>bonsai/udc-analysis — オープン民謡の配下の分析 repo</footer>
 </div>
 
 <script>
-  var buttons = Array.prototype.slice.call(document.querySelectorAll('nav.tabs button'));
-  function activate(btn){
-    buttons.forEach(function(b){
-      var on = b === btn;
-      b.setAttribute('aria-selected', on ? 'true' : 'false');
-      document.getElementById(b.getAttribute('aria-controls')).classList.toggle('active', on);
-    });
-  }
-  buttons.forEach(function(b){ b.addEventListener('click', function(){ activate(b); }); });
-  // URL ハッシュ（#analysis / #data / #join）で初期タブを選べるようにする
-  var map = { '#analysis':0, '#data':1, '#join':2 };
-  if (location.hash in map) activate(buttons[map[location.hash]]);
+var buttons = Array.prototype.slice.call(document.querySelectorAll('nav.tabs button'));
+function activate(btn){
+buttons.forEach(function(b){
+var on = b === btn;
+b.setAttribute('aria-selected', on? 'true': 'false');
+document.getElementById(b.getAttribute('aria-controls')).classList.toggle('active', on);
+});
+}
+buttons.forEach(function(b){ b.addEventListener('click', function(){ activate(b);});});
+// URL ハッシュ（#about / #analysis / #easy / #cases / #minyo / #join）で初期タブを選べるようにする
+var map = { '#about':0, '#analysis':1, '#easy':2, '#cases':3, '#minyo':4, '#join':5,
+'#data':3};
+if (location.hash in map) activate(buttons[map[location.hash]]);
 </script>
 </body>
 </html>
