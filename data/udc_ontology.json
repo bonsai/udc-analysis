@@ -1,0 +1,321 @@
+{
+  "ontology": {
+    "id": "udc-awards-ontology",
+    "label": "UDC受賞作品オントロジー",
+    "version": "0.1.0",
+    "language": "ja",
+    "scope": "アーバンデータチャレンジの受賞作品を、作品・地域課題・データ・手法・実装・社会的効果の関係として記述するための概念モデル",
+    "status": "draft",
+    "source_dataset": "data/udc_awards.json",
+    "source_record_count": 298,
+    "principles": [
+      "既存の受賞データを正本とし、オントロジーは意味づけの層として分離する",
+      "公式に記載された事実と、分析者が推定した意味を区別する",
+      "不明な値は推測で補完せず、未記録として保持する",
+      "一つの作品が複数の課題・データ・手法・効果に関係することを許容する"
+    ]
+  },
+  "classes": [
+    {
+      "id": "AwardedWork",
+      "label": "受賞作品",
+      "description": "UDCの審査結果に掲載された作品・活動・データ・アイデア。中心となる実体。",
+      "source_fields": [
+        "title"
+      ]
+    },
+    {
+      "id": "CompetitionEdition",
+      "label": "開催年",
+      "description": "作品が受賞したUDCの開催回。",
+      "source_fields": [
+        "year"
+      ]
+    },
+    {
+      "id": "Award",
+      "label": "賞",
+      "description": "公式審査結果に記載された賞名。賞位と特別賞を混同しない。",
+      "source_fields": [
+        "award"
+      ]
+    },
+    {
+      "id": "Division",
+      "label": "部門",
+      "description": "応募・審査上の部門。年によって名称や構成が異なる。",
+      "source_fields": [
+        "division"
+      ]
+    },
+    {
+      "id": "Theme",
+      "label": "テーマ",
+      "description": "公式に付与された地域課題・分野の分類。空欄は未分類として扱う。",
+      "source_fields": [
+        "theme"
+      ]
+    },
+    {
+      "id": "ProjectType",
+      "label": "作品タイプ",
+      "description": "アプリケーション、アクティビティ、データ、アイデア等の形式分類。",
+      "source_fields": [
+        "type"
+      ]
+    },
+    {
+      "id": "Team",
+      "label": "チーム・制作者",
+      "description": "公式資料に記載されたチーム名・制作者。未記載の場合は空欄を維持する。",
+      "source_fields": [
+        "team"
+      ]
+    },
+    {
+      "id": "SourcePage",
+      "label": "出典ページ",
+      "description": "作品情報を確認できる公式審査結果ページ。",
+      "source_fields": [
+        "source_url"
+      ]
+    },
+    {
+      "id": "地域課題",
+      "label": "地域課題",
+      "description": "作品が解決・緩和・可視化しようとする地域や社会の課題。分析時に抽出する概念。",
+      "evidence": "analyst_extracted"
+    },
+    {
+      "id": "対象地域",
+      "label": "対象地域",
+      "description": "作品が扱う地理的な範囲・自治体・地区。",
+      "evidence": "source_or_analyst_extracted"
+    },
+    {
+      "id": "データ資源",
+      "label": "データ資源",
+      "description": "作品が利用・整備・生成・公開するデータや情報資源。",
+      "evidence": "source_or_analyst_extracted"
+    },
+    {
+      "id": "技術・手法",
+      "label": "技術・手法",
+      "description": "データ処理、可視化、分析、アプリ、参加型調査などの方法。",
+      "evidence": "source_or_analyst_extracted"
+    },
+    {
+      "id": "実装・活動",
+      "label": "実装・活動",
+      "description": "サービス、アプリ、イベント、運用、協働など実際に行われること。",
+      "evidence": "source_or_analyst_extracted"
+    },
+    {
+      "id": "受益者・担い手",
+      "label": "受益者・担い手",
+      "description": "住民、来訪者、行政、事業者、研究者など関係する人々。",
+      "evidence": "source_or_analyst_extracted"
+    },
+    {
+      "id": "社会的効果",
+      "label": "社会的効果",
+      "description": "行動変容、課題認知、継承、利便性、防災力など期待・確認される変化。",
+      "evidence": "source_or_analyst_extracted"
+    }
+  ],
+  "relations": [
+    {
+      "id": "receivedAward",
+      "label": "受賞した",
+      "domain": "AwardedWork",
+      "range": "Award",
+      "description": "作品と公式賞名を結びつける。"
+    },
+    {
+      "id": "awardedIn",
+      "label": "開催年に属する",
+      "domain": "AwardedWork",
+      "range": "CompetitionEdition",
+      "description": "作品が掲載された開催回を示す。"
+    },
+    {
+      "id": "enteredIn",
+      "label": "応募部門",
+      "domain": "AwardedWork",
+      "range": "Division",
+      "description": "公式資料に記載された部門を示す。"
+    },
+    {
+      "id": "classifiedByTheme",
+      "label": "テーマ分類",
+      "domain": "AwardedWork",
+      "range": "Theme",
+      "description": "公式テーマ分類との関係。分類がない場合は関係を作らない。"
+    },
+    {
+      "id": "hasProjectType",
+      "label": "作品タイプ",
+      "domain": "AwardedWork",
+      "range": "ProjectType",
+      "description": "公式タイプ分類との関係。"
+    },
+    {
+      "id": "createdBy",
+      "label": "制作した",
+      "domain": "Team",
+      "range": "AwardedWork",
+      "description": "チーム・制作者と作品の関係。"
+    },
+    {
+      "id": "documentedAt",
+      "label": "出典",
+      "domain": "AwardedWork",
+      "range": "SourcePage",
+      "description": "公式審査結果ページへの参照。"
+    },
+    {
+      "id": "addresses",
+      "label": "取り組む",
+      "domain": "AwardedWork",
+      "range": "地域課題",
+      "description": "作品が対象とする課題。"
+    },
+    {
+      "id": "targetsArea",
+      "label": "対象とする",
+      "domain": "AwardedWork",
+      "range": "対象地域",
+      "description": "作品が扱う地理的範囲。"
+    },
+    {
+      "id": "usesData",
+      "label": "利用する",
+      "domain": "AwardedWork",
+      "range": "データ資源",
+      "description": "作品が利用するデータ。"
+    },
+    {
+      "id": "createsData",
+      "label": "生成・整備する",
+      "domain": "AwardedWork",
+      "range": "データ資源",
+      "description": "作品が新たに作成・整備するデータ。"
+    },
+    {
+      "id": "employsMethod",
+      "label": "活用する",
+      "domain": "AwardedWork",
+      "range": "技術・手法",
+      "description": "作品が用いる技術や方法。"
+    },
+    {
+      "id": "implements",
+      "label": "実装する",
+      "domain": "AwardedWork",
+      "range": "実装・活動",
+      "description": "作品として提供する機能・活動。"
+    },
+    {
+      "id": "engages",
+      "label": "関わる",
+      "domain": "AwardedWork",
+      "range": "受益者・担い手",
+      "description": "利用者、参加者、協働者との関係。"
+    },
+    {
+      "id": "aimsFor",
+      "label": "目指す効果",
+      "domain": "AwardedWork",
+      "range": "社会的効果",
+      "description": "作品が目指す社会的な変化。"
+    }
+  ],
+  "vocabularies": {
+    "project_types": [
+      "アプリケーション",
+      "アクティビティ",
+      "データ",
+      "アイデア"
+    ],
+    "themes": [
+      "生活・文化・地域アーカイブ",
+      "産業・観光",
+      "道路・交通",
+      "防犯・防災",
+      "まちづくり・都市計画",
+      "住宅・土地・公園・公共施設",
+      "教育・政治",
+      "河川・港湾・上下水道",
+      "医療・健康",
+      "農業・林業・漁業"
+    ],
+    "award_interpretation": {
+      "rule": "公式の賞名は原文のまま保持する。金賞級・銀賞級・銅賞級への集約は分析用の派生分類であり、公式の賞体系ではない。",
+      "derived_groups": [
+        "金賞級",
+        "銀賞級",
+        "銅賞級",
+        "特別賞・その他"
+      ]
+    }
+  },
+  "record_mapping": {
+    "year": "CompetitionEdition",
+    "division": "Division",
+    "award": "Award",
+    "theme": "Theme",
+    "type": "ProjectType",
+    "title": "AwardedWork",
+    "team": "Team",
+    "source_url": "SourcePage"
+  },
+  "analytical_workflow": [
+    {
+      "step": 1,
+      "label": "公式レコードを保持",
+      "detail": "udc_awards.jsonの原文・空欄・出典URLを変更しない。"
+    },
+    {
+      "step": 2,
+      "label": "概念を抽出",
+      "detail": "作品タイトルや説明、公式ページから課題・地域・データ・手法を抽出する。"
+    },
+    {
+      "step": 3,
+      "label": "関係を付与",
+      "detail": "作品と概念を複数対複数で結びつける。"
+    },
+    {
+      "step": 4,
+      "label": "根拠を記録",
+      "detail": "公式記述・分析者の推定・未確認を区別し、根拠URLや引用箇所を残す。"
+    },
+    {
+      "step": 5,
+      "label": "横断分析",
+      "detail": "課題×データ、手法×効果、地域×担い手などの関係を比較する。"
+    }
+  ],
+  "evidence_levels": [
+    {
+      "id": "official",
+      "label": "公式記載",
+      "description": "公式審査結果や作品の公開資料に明記されている。"
+    },
+    {
+      "id": "derived",
+      "label": "分析者による抽出",
+      "description": "公開資料を読み、定義したルールに従って概念を付与した。"
+    },
+    {
+      "id": "hypothesis",
+      "label": "仮説",
+      "description": "追加調査・確認が必要な解釈。"
+    },
+    {
+      "id": "unknown",
+      "label": "未確認",
+      "description": "情報が見つからない、または根拠が不足している。"
+    }
+  ]
+}
