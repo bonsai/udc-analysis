@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="オープン民謡 — 民謡・盆踊りの記録をオープンデータにし、踊りの動きを未来へつなぐプロジェクト。">
+<title>オープン民謡 — オープンミンヨウコトハジメ</title>
+<style>
+  :root {
+    --ink: #22271f;
+    --paper: #f7f5ee;
+    --card: #fffdf6;
+    --line: #d8d2c0;
+    --accent: #2e5e3f;
+    --accent-soft: #e4ecdf;
+    --gold: #b98a1c;
+    --muted: #6b6f63;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    line-height: 1.85;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 28px 18px 64px; }
+  header { text-align: center; padding: 18px 0 20px; }
+  header h1 { font-size: clamp(30px, 6vw, 42px); margin: 0; letter-spacing: .06em; }
+  header .sub { color: var(--muted); font-size: 14px; letter-spacing: .14em; margin-top: 4px; }
+  header .lead { max-width: 640px; margin: 16px auto 0; font-size: 16px; text-align: left; }
+  .nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 12px 0 24px; }
+  .nav a { display: inline-block; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); text-decoration: none; font-weight: 700; }
+  .nav a.primary { background: var(--accent); color: white; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 0 0 16px; }
+  h2 { font-size: 21px; margin: 2px 0 12px; padding-left: 10px; border-left: 6px solid var(--accent); }
+  h3 { font-size: 16px; margin: 18px 0 6px; color: var(--accent); }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0 8px 1.2em; padding: 0; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  .tagline { display: inline-block; margin-top: 10px; padding: 4px 12px; border-radius: 999px; background: #f3e3b3; font-weight: 700; }
+  .note { color: var(--muted); font-size: 13px; }
+  footer { margin-top: 34px; text-align: center; color: var(--muted); font-size: 13px; }
+  @media (max-width: 520px) { .card { padding: 17px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>オープン民謡</h1>
+    <div class="sub">OPEN MINYOU · OPEN MINYO KOTOHAJIME</div>
+    <p class="lead">民謡・民踊・民舞、そして盆踊りと祭り。地域に残る歌と踊りを、見つけられるデータ、使えるデータ、受け継げるデータにしていくプロジェクトです。</p>
+    <span class="tagline">盆からボーン、ボーンから盆。</span>
+  </header>
+
+  <nav class="nav" aria-label="関連ページ">
+    <a href="../">UDC分析トップへ</a>
+    <a class="primary" href="https://github.com/bonsai/open-minyo">プロジェクトの正本</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>UDC2026 応募プロジェクト</h2>
+      <p><strong>オープン民謡</strong>（副題：オープンミンヨウコトハジメ）。アーバンデータチャレンジ2026（UDC2026）への応募プロジェクトです。UDCの受賞作分析は、企画の判断材料として活用しています。</p>
+      <p><strong>応募締切：</strong>2026年12月27日</p>
+    </section>
+
+    <section class="card">
+      <h2>課題 ― 使えるデータが、無い</h2>
+      <p>対象は、民謡の歌と踊り ― 民謡・民踊・民舞、そして盆踊りと祭りです。担い手の高齢化で後継者が不足し、継承を支えるはずの記録データも、使える形では存在しません。音源の所蔵はあってもオープンデータになっておらず、振付図は紙のまま各地に眠り、踊りの動きそのものを表すデータ（ボーン＝骨の動きのデータ）は皆無。「どこに何があるか」という所在情報すらまとまっていません。</p>
+    </section>
+
+    <section class="card">
+      <h2>提案 ― 無いデータを作る</h2>
+      <ul>
+        <li><strong>柱1：所在目録を作る</strong> ― 自治体・図書館にアンケートを行い、「民謡・盆踊りのデータが、どこに、どんな形であるか（あるいは無いか）」を集めて公開する。回答の有無も含めて記録し、自治体ごとの取り組み評価にもつなぐ。</li>
+        <li><strong>柱2：踊りをボーンデータ化する</strong> ― 作戦A「映像 → ボーン」（踊りの映像から骨の動きを抽出）と、作戦B「紙 → ボーン」（紙の振付図を読み取りボーンデータに変換）の二つの入り口で、踊りをデータとして記録・再構成する。</li>
+        <li><strong>柱3：評価につなぐ</strong> ― アンケート結果を、自治体の文化行政を考える材料（自治体の成績表）として連結する。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>実証 ― 海南小唄で、すでに作れた</h2>
+      <p>和歌山県海南市の「海南小唄」では、紙の振付図から17手順すべてのボーン化に成功し、棒人形 → アバター → 猫キャラクターが同じ振付で踊る3段階の動画まで通しで実証済みです。「紙 → ボーン → 踊る姿」が実際に作れることを示しました。</p>
+    </section>
+
+    <section class="card">
+      <h2>関連プロジェクト・資料</h2>
+      <ul>
+        <li>ハブ（プロジェクトの正本）：<a href="https://github.com/bonsai/open-minyo">bonsai/open-minyo（GitHub）</a></li>
+        <li>提案書：<a href="https://github.com/bonsai/open-minyo/blob/main/docs/proposal.md">docs/proposal.md</a> ／ コンセプト：<a href="https://github.com/bonsai/open-minyo/blob/main/docs/concept.md">docs/concept.md</a></li>
+        <li>民謡レーダー（全国展開のレーダーアプリ）：<a href="https://bonsai.github.io/minyo-radar/">bonsai.github.io/minyo-radar</a></li>
+        <li>スカウター「迷っていいとも！」（街道民謡の音声ナビ）：<a href="https://bonsai.github.io/kaidou-minyou/voice-navi.html">bonsai.github.io/kaidou-minyou/voice-navi.html</a></li>
+        <li>曲と動き（全国制覇・ボーンデータ）：<a href="https://github.com/bonsai/zenkoku-seiha">bonsai/zenkoku-seiha（GitHub）</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>オープン民謡 — 民謡を、記録して、つないで、ひらく。</footer>
+</div>
+</body>
+</html>
