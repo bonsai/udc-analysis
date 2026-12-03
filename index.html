@@ -60,6 +60,21 @@
   .chart-card h3{margin:0 0 12px}
   .chart-box{position:relative;height:300px}
   .chart-note{font-size:13px;color:var(--muted);margin-top:12px}
+  .ontology-summary{background:var(--accent-soft);border-radius:10px;padding:16px 18px;margin-bottom:18px}
+  .ontology-summary strong{font-size:18px;color:var(--accent)}
+  .ontology-chain{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:14px 0}
+  .ontology-node{background:var(--accent-soft);border:1px solid var(--line);border-radius:8px;padding:8px 11px;font-weight:700}
+  .ontology-arrow{color:var(--gold);font-weight:800}
+  .ontology-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+  .ontology-card{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:13px}
+  .ontology-card strong{display:block;color:var(--accent)}
+  .ontology-card code{font-size:11px;color:var(--muted)}
+  .ontology-card p{font-size:13px;margin:7px 0}
+  .ontology-card small{display:block;font-size:11px;color:var(--muted)}
+  .ontology-table{font-size:13px}
+  .ontology-steps li{padding:5px 0}
+  .ontology-steps strong{display:block;color:var(--accent)}
+  .ontology-evidence{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 16px}
   nav.tabs button:hover{background:var(--accent-soft);color:var(--ink)}
   nav.tabs button[aria-selected="true"]:hover{background:var(--accent);color:#fff}
   footer{margin-top:34px;text-align:center;color:var(--muted);font-size:13px}
@@ -77,6 +92,7 @@
     <button role="tab" id="tab-btn-about" aria-controls="tab-about" aria-selected="true">概要</button>
     <button role="tab" id="tab-btn-analysis" aria-controls="tab-analysis" aria-selected="false">分析</button>
     <button role="tab" id="tab-btn-charts" aria-controls="tab-charts" aria-selected="false">グラフ</button>
+    <button role="tab" id="tab-btn-ontology" aria-controls="tab-ontology" aria-selected="false">オントロジー</button>
     <button role="tab" id="tab-btn-easy" aria-controls="tab-easy" aria-selected="false">やさしい傾向解説</button>
     <button role="tab" id="tab-btn-cases" aria-controls="tab-cases" aria-selected="false">個別案件</button>
     <button role="tab" id="tab-btn-minyo" aria-controls="tab-minyo" aria-selected="false">民謡プロジェクト</button>
@@ -208,6 +224,28 @@
       <li>賞の内訳は賞名の文字列から金賞級・銀賞級・銅賞級・特別賞等に機械的に分類した参考値です。公式の賞位体系そのものではありません。</li>
     </ul>
     <p class="chart-note" id="chart-status" role="status">グラフデータを読み込む準備ができています。</p>
+  </div>
+</section>
+
+<section class="panel" id="tab-ontology" role="tabpanel" aria-labelledby="tab-btn-ontology">
+  <div class="card">
+    <h2>UDC受賞作品オントロジー</h2>
+    <p>受賞作品を、作品名やテーマの一覧から一歩進めて、地域課題・対象地域・データ資源・技術や手法・実装・担い手・社会的効果の関係として捉えるための概念モデルです。</p>
+    <p>既存の受賞データ298件は変更せず、意味づけの層を独立したJSONとして追加しています。現在は概念モデルのドラフトで、作品ごとの意味づけは根拠を確認しながら段階的に付与します。</p>
+    <p class="chart-note" id="ontology-status" role="status">オントロジー定義を読み込む準備ができています。</p>
+  </div>
+  <div class="card" id="ontology-content">
+    <p class="note">オントロジーの定義を読み込んでいます。</p>
+  </div>
+  <div class="card">
+    <h2>設計上の約束</h2>
+    <ul>
+      <li>公式資料に書かれた事実と、分析者が抽出した解釈を分ける。</li>
+      <li>空欄や不明点を推測で埋めない。</li>
+      <li>一つの作品に複数の課題・データ・手法・効果が結びつくことを許容する。</li>
+      <li>公式の賞名は原文のまま保持し、賞位の集約は分析用の派生分類として扱う。</li>
+    </ul>
+    <p>定義ファイル：<a href="https://github.com/bonsai/udc-analysis/blob/main/data/udc_ontology.json">data/udc_ontology.json</a> ／ 表示ロジック：<a href="https://github.com/bonsai/udc-analysis/blob/main/analysis/ontology.js">analysis/ontology.js</a></p>
   </div>
 </section>
 
@@ -650,10 +688,11 @@ buttons.forEach(function(b){ b.addEventListener('click', function(){ activate(b)
 // グラフタブを開いたときに JSON から描画
 
 // URL ハッシュ（#about / #analysis / #easy / #cases / #minyo / #join）で初期タブを選べるようにする
-var map = { '#about':0, '#analysis':1, '#charts':2, '#easy':3, '#cases':4, '#minyo':5, '#join':6,
-'#data':3};
+var map = { '#about':0, '#analysis':1, '#charts':2, '#ontology':3, '#easy':4, '#cases':5, '#minyo':6, '#join':7,
+'#data':4};
 if (location.hash in map) activate(buttons[map[location.hash]]);
 </script>
 <script src="analysis/charts.js"></script>
+<script src="analysis/ontology.js"></script>
 </body>
 </html>
