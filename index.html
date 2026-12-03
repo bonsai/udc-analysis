@@ -24,11 +24,10 @@
     padding:9px 20px;border-radius:999px;cursor:pointer}
   nav.tabs button[aria-selected="true"]{background:var(--accent);color:#fff}
   nav.tabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-  nav.tabs .tab-link{
-    display:inline-block;border:1.5px solid var(--accent);background:transparent;color:var(--accent);
-    font:inherit;font-size:15px;font-weight:700;letter-spacing:.05em;
-    padding:9px 20px;border-radius:999px;text-decoration:none}
-  nav.tabs .tab-link:hover{background:var(--accent-soft);color:var(--ink)}
+  .minyou-link{text-align:center;margin:-8px 0 22px}
+  .minyou-link a{display:inline-block;padding:7px 16px;border:1.5px solid var(--accent);
+    border-radius:999px;text-decoration:none;font-weight:700}
+  .minyou-link a:hover{background:var(--accent-soft);color:var(--ink)}
   section.panel{display:none}
   section.panel.active{display:block}
   .card{background:var(--card);border:1px solid var(--line);border-radius:10px;
@@ -100,10 +99,11 @@
     <button role="tab" id="tab-btn-ontology" aria-controls="tab-ontology" aria-selected="false">オントロジー</button>
     <button role="tab" id="tab-btn-easy" aria-controls="tab-easy" aria-selected="false">やさしい傾向解説</button>
     <button role="tab" id="tab-btn-cases" aria-controls="tab-cases" aria-selected="false">個別案件</button>
-    <a href="minyou/" class="tab-link">オープン民謡 ↗</a>
+
     <button role="tab" id="tab-btn-join" aria-controls="tab-join" aria-selected="false">共同研究者募集</button>
 
   </nav>
+  <p class="minyou-link"><a href="minyou/">オープン民謡の独立ページへ ↗</a></p>
 
   <!-- ===== タブ1：概要（コンテスト自体） ===== -->
   <section class="panel active" id="tab-about" role="tabpanel" aria-labelledby="tab-btn-about">
