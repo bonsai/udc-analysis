@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>udc-analysis — UDCの概要と受賞作分析、オープン民謡</title>
+<title>udc-analysis — UDCの概要と受賞作分析</title>
 <style>
   :root{
     --ink:#22271f; --paper:#f7f5ee; --card:#fffdf6; --line:#d8d2c0;
@@ -24,6 +24,11 @@
     padding:9px 20px;border-radius:999px;cursor:pointer}
   nav.tabs button[aria-selected="true"]{background:var(--accent);color:#fff}
   nav.tabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  nav.tabs .tab-link{
+    display:inline-block;border:1.5px solid var(--accent);background:transparent;color:var(--accent);
+    font:inherit;font-size:15px;font-weight:700;letter-spacing:.05em;
+    padding:9px 20px;border-radius:999px;text-decoration:none}
+  nav.tabs .tab-link:hover{background:var(--accent-soft);color:var(--ink)}
   section.panel{display:none}
   section.panel.active{display:block}
   .card{background:var(--card);border:1px solid var(--line);border-radius:10px;
@@ -95,7 +100,7 @@
     <button role="tab" id="tab-btn-ontology" aria-controls="tab-ontology" aria-selected="false">オントロジー</button>
     <button role="tab" id="tab-btn-easy" aria-controls="tab-easy" aria-selected="false">やさしい傾向解説</button>
     <button role="tab" id="tab-btn-cases" aria-controls="tab-cases" aria-selected="false">個別案件</button>
-    <button role="tab" id="tab-btn-minyo" aria-controls="tab-minyo" aria-selected="false">民謡プロジェクト</button>
+    <a href="minyou/" class="tab-link">オープン民謡 ↗</a>
     <button role="tab" id="tab-btn-join" aria-controls="tab-join" aria-selected="false">共同研究者募集</button>
 
   </nav>
@@ -621,31 +626,7 @@
 </div>
 </section>
 
-<!-- ===== タブ5：民謡プロジェクト ===== -->
-<section class="panel" id="tab-minyo" role="tabpanel" aria-labelledby="tab-btn-minyo">
-<div class="card">
-<h2>オープン民謡 ― UDC2026 応募プロジェクト</h2>
-<p><strong>オープン民謡</strong>（副題：オープンミンヨウコトハジメ）。キャッチコピーは「盆からボーン、ボーンから盆」。アーバンデータチャレンジ2026（UDC2026）への応募プロジェクトで、この udc-analysis（受賞の力学という「外の環境」の分析）が企画の判断材料になっています。本応募の締切は 2026年12月27日です。</p>
-<h3>課題 ― 使えるデータが、無い</h3>
-<p>対象は、民謡の歌と踊り ― 民謡・民踊・民舞、そして盆踊りと祭りです。担い手の高齢化で後継者が不足し、継承を支えるはずの記録データも、使える形では存在しません。音源の所蔵はあってもオープンデータになっておらず、振付図は紙のまま各地に眠り、踊りの動きそのものを表すデータ（ボーン＝骨の動きのデータ）は皆無。「どこに何があるか」という所在情報すらまとまっていません。</p>
-<h3>提案 ― 無いデータを作る</h3>
-<ul>
-<li><strong>柱1：所在目録を作る</strong> ― 自治体・図書館にアンケートを行い、「民謡・盆踊りのデータが、どこに、どんな形であるか（あるいは無いか）」を集めて公開する。回答の有無も含めて記録し、自治体ごとの取り組み評価にもつなぐ。</li>
-<li><strong>柱2：踊りをボーンデータ化する</strong> ― 作戦A「映像 → ボーン」（踊りの映像から骨の動きを抽出）と、作戦B「紙 → ボーン」（紙の振付図を読み取りボーンデータに変換）の二つの入り口で、踊りをデータとして記録・再構成する。</li>
-<li><strong>柱3：評価につなぐ</strong> ― アンケート結果を、自治体の文化行政を考える材料（自治体の成績表）として連結する。</li>
-</ul>
-<h3>実証 ― 海南小唄で、すでに作れた</h3>
-<p>和歌山県海南市の「海南小唄」では、紙の振付図から17手順すべてのボーン化に成功し、棒人形 → アバター → 猫キャラクターが同じ振付で踊る3段階の動画まで通しで実証済みです。「紙 → ボーン → 踊る姿」が実際に作れることを示しました。</p>
-<h3>リンク</h3>
-<ul>
-<li>ハブ（プロジェクトの正本）：<a href="https://github.com/bonsai/open-minyo">bonsai/open-minyo（GitHub）</a></li>
-<li>提案書：<a href="https://github.com/bonsai/open-minyo/blob/main/docs/proposal.md">docs/proposal.md</a>／コンセプト：<a href="https://github.com/bonsai/open-minyo/blob/main/docs/concept.md">docs/concept.md</a></li>
-<li>民謡レーダー（全国展開のレーダーアプリ）：<a href="https://bonsai.github.io/minyo-radar/">bonsai.github.io/minyo-radar</a></li>
-<li>スカウター「迷っていいとも！」（街道民謡の音声ナビ）：<a href="https://bonsai.github.io/kaidou-minyou/voice-navi.html">bonsai.github.io/kaidou-minyou/voice-navi.html</a></li>
-<li>曲と動き（全国制覇・ボーンデータ）：<a href="https://github.com/bonsai/zenkoku-seiha">bonsai/zenkoku-seiha（GitHub）</a></li>
-</ul>
-</div>
-</section>
+
 
 <!-- ===== タブ6：共同研究者募集 ===== -->
 <section class="panel" id="tab-join" role="tabpanel" aria-labelledby="tab-btn-join">
@@ -674,7 +655,7 @@
 
 
 
-<footer>bonsai/udc-analysis — オープン民謡の配下の分析 repo</footer>
+<footer>bonsai/udc-analysis — UDC受賞作分析</footer>
 </div>
 
 
@@ -694,7 +675,7 @@ buttons.forEach(function(b){ b.addEventListener('click', function(){ activate(b)
 // グラフタブを開いたときに JSON から描画
 
 // URL ハッシュ（#about / #analysis / #easy / #cases / #minyo / #join）で初期タブを選べるようにする
-var map = { '#about':0, '#analysis':1, '#charts':2, '#ontology':3, '#easy':4, '#cases':5, '#minyo':6, '#join':7,
+var map = { '#about':0, '#analysis':1, '#charts':2, '#ontology':3, '#easy':4, '#cases':5, '#join':6,
 '#data':4};
 if (location.hash in map) activate(buttons[map[location.hash]]);
 </script>
