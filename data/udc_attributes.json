@@ -1,0 +1,4971 @@
+{
+  "metadata": {
+    "id": "udc-award-attributes",
+    "version": "0.1.0",
+    "status": "provisional",
+    "source_dataset": "data/udc_awards.json",
+    "source_record_count": 298,
+    "aggregation_unit": "受賞レコード（同一作品が複数賞に掲載される場合は複数件として計上）",
+    "region_method": "作品名・チーム名に明記された都道府県名、および確認可能な市区町村名から都道府県を補完。賞名や審査員所在地は地域根拠に使用しない。",
+    "organization_method": "チーム欄の文字列に含まれる組織種別キーワードから暫定分類。正式な法人格・所在地を示すものではない。",
+    "limitations": [
+      "チーム欄が空欄・ダッシュのレコードは団体属性を集計できない。",
+      "2023〜2025年はチーム欄が収録されていない。",
+      "作品の対象地域と受賞団体の所在地は別概念。",
+      "同一作品の複数受賞は別レコードとして集計する。"
+    ]
+  },
+  "aggregates": {
+    "by_prefecture": [
+      {
+        "label": "埼玉県",
+        "count": 5
+      },
+      {
+        "label": "広島県",
+        "count": 5
+      },
+      {
+        "label": "東京都",
+        "count": 4
+      },
+      {
+        "label": "愛知県",
+        "count": 4
+      },
+      {
+        "label": "熊本県",
+        "count": 3
+      },
+      {
+        "label": "福島県",
+        "count": 2
+      },
+      {
+        "label": "岐阜県",
+        "count": 2
+      },
+      {
+        "label": "北海道",
+        "count": 1
+      },
+      {
+        "label": "山口県",
+        "count": 1
+      },
+      {
+        "label": "島根県",
+        "count": 1
+      },
+      {
+        "label": "福井県",
+        "count": 1
+      },
+      {
+        "label": "兵庫県",
+        "count": 1
+      },
+      {
+        "label": "富山県",
+        "count": 1
+      },
+      {
+        "label": "静岡県",
+        "count": 1
+      },
+      {
+        "label": "新潟県",
+        "count": 1
+      },
+      {
+        "label": "長野県",
+        "count": 1
+      }
+    ],
+    "by_municipality": [
+      {
+        "label": "日野市",
+        "count": 4
+      },
+      {
+        "label": "会津若松市",
+        "count": 2
+      },
+      {
+        "label": "名古屋市",
+        "count": 2
+      },
+      {
+        "label": "坂戸市",
+        "count": 2
+      },
+      {
+        "label": "安芸高田市",
+        "count": 2
+      },
+      {
+        "label": "山口市",
+        "count": 1
+      },
+      {
+        "label": "安来市",
+        "count": 1
+      },
+      {
+        "label": "新潟市",
+        "count": 1
+      },
+      {
+        "label": "さいたま市",
+        "count": 1
+      },
+      {
+        "label": "高山市",
+        "count": 1
+      },
+      {
+        "label": "豊山町",
+        "count": 1
+      },
+      {
+        "label": "玉名市",
+        "count": 1
+      },
+      {
+        "label": "熊本市",
+        "count": 1
+      },
+      {
+        "label": "和光市",
+        "count": 1
+      }
+    ],
+    "by_organization_category": [
+      {
+        "label": "記載なし",
+        "count": 127
+      },
+      {
+        "label": "個人・所属不明",
+        "count": 84
+      },
+      {
+        "label": "プロジェクト・任意チーム",
+        "count": 35
+      },
+      {
+        "label": "シビックテック・地域コミュニティ",
+        "count": 18
+      },
+      {
+        "label": "大学・高専・学校",
+        "count": 15
+      },
+      {
+        "label": "個人名＋所属（分類未確定）",
+        "count": 10
+      },
+      {
+        "label": "企業",
+        "count": 8
+      },
+      {
+        "label": "行政・公共機関",
+        "count": 1
+      }
+    ],
+    "coverage": {
+      "total_records": 298,
+      "records_with_prefecture_mention": 34,
+      "records_with_municipality_mention": 21,
+      "records_with_team_text": 171,
+      "records_with_classified_organization": 77
+    }
+  },
+  "records": [
+    {
+      "record_index": 0,
+      "year": 2015,
+      "title": "そなえど",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 1,
+      "year": 2015,
+      "title": "高精度エリアレポーティングサービスSpaada",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 2,
+      "year": 2015,
+      "title": "しずみち探検隊",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 3,
+      "year": 2015,
+      "title": "松江データ歴史クイズマップ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 4,
+      "year": 2015,
+      "title": "写真で紐解くたまがわ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 5,
+      "year": 2015,
+      "title": "会津若松市空間位置情報付き写真データの整備と普及",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "会津若松市"
+      ],
+      "normalized_prefectures": [
+        "福島県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 6,
+      "year": 2015,
+      "title": "Tenbin",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 7,
+      "year": 2015,
+      "title": "陣痛ダイアリーによる男女共同参画社会を目指すKODOプロジェクト",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 8,
+      "year": 2015,
+      "title": "さすけね降雪情報登録システム",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 9,
+      "year": 2015,
+      "title": "交通量計測器TRAPO",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 10,
+      "year": 2015,
+      "title": "マプコXD",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 11,
+      "year": 2015,
+      "title": "大津祭曳山ストーリーテラー",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 12,
+      "year": 2015,
+      "title": "北海道統計データ閲覧ツール Seseki",
+      "team": "",
+      "prefecture_mentions": [
+        "北海道"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "北海道"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 13,
+      "year": 2016,
+      "title": "Lightweight Road Manager",
+      "team": "前田紘弥（Bootcampers）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 14,
+      "year": 2016,
+      "title": "オガルコ",
+      "team": "山形巧哉（ハウモリ）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 15,
+      "year": 2016,
+      "title": "土地スカウター",
+      "team": "宮内はじめ（フリーザ一味）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 16,
+      "year": 2016,
+      "title": "のとノットアローン",
+      "team": "坂井理笑（コード・フォー・カナザワ プロジェクトNNA！）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 17,
+      "year": 2016,
+      "title": "インバウンド向け観光アプリAfter Fiver",
+      "team": "古崎晃司（AfterFiver開発Team）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 18,
+      "year": 2016,
+      "title": "MyCityForecastを活用したシミュレーションワークショップ",
+      "team": "松本 八治（Code for Nanto）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 19,
+      "year": 2016,
+      "title": "wikipedia TOWN in school",
+      "team": "諸田和幸（高遠ぶらり×高遠高校）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 20,
+      "year": 2016,
+      "title": "“地図を使った地域づくり”のすすめ with オープンマップ＠山口市",
+      "team": "柳登志郎（『オープンマップ＠山口市』利活用推進チーム）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "山口市"
+      ],
+      "normalized_prefectures": [
+        "山口県"
+      ],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 21,
+      "year": 2016,
+      "title": "パーソナルデータからオープンデータへ ～住民基本台帳を匿名加工しオープンデータに！！～",
+      "team": "伊藤文徳（会津若松市市民課）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "会津若松市"
+      ],
+      "normalized_prefectures": [
+        "福島県"
+      ],
+      "organization_category": "行政・公共機関",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 22,
+      "year": 2016,
+      "title": "地方議会議事録検索 議事ロックス",
+      "team": "小田恭央",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 23,
+      "year": 2016,
+      "title": "観光客向けの京都らしいデータ・セット",
+      "team": "坂ノ下 勝幸",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 24,
+      "year": 2016,
+      "title": "PCDB",
+      "team": "亀山豪大（ASH）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 25,
+      "year": 2016,
+      "title": "生存確率",
+      "team": "山本 雄一（Probability of survival）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 26,
+      "year": 2016,
+      "title": "子育てイベントカレンダー「ぽかぽか」日野市版",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "日野市"
+      ],
+      "normalized_prefectures": [
+        "東京都"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 27,
+      "year": 2016,
+      "title": "写真からどこ行くの？",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 28,
+      "year": 2016,
+      "title": "写真からどこ行くの？",
+      "team": "藤田紗雪",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 29,
+      "year": 2016,
+      "title": "Lightweight Road Manager",
+      "team": "前田紘弥（Bootcampers）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 30,
+      "year": 2016,
+      "title": "coco.ne",
+      "team": "大野祐一（BOUSE）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 31,
+      "year": 2016,
+      "title": "PCDB",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 32,
+      "year": 2016,
+      "title": "子育てイベントカレンダー「ぽかぽか」日野市版",
+      "team": "秦那実（首都大学東京)",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "日野市"
+      ],
+      "normalized_prefectures": [
+        "東京都"
+      ],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 33,
+      "year": 2016,
+      "title": "My 防災ノート",
+      "team": "佐野大河・木村汐里（首都大学東京）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 34,
+      "year": 2016,
+      "title": "Oya talk",
+      "team": "進路を親と話さなかった芸人",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 35,
+      "year": 2017,
+      "title": "詳細トイレ情報",
+      "team": "お出かけお助けたい",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 36,
+      "year": 2017,
+      "title": "POSTi",
+      "team": "POSTi 推進チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 37,
+      "year": 2017,
+      "title": "全天球カメラによる歩道現況調査",
+      "team": "目黒純",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 38,
+      "year": 2017,
+      "title": "衆議院小選挙区ポリゴンデータ及び国勢調査小選挙区集計データ",
+      "team": "西沢明",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 39,
+      "year": 2017,
+      "title": "Ubiquitous Surveying ~暮らしを支える公共測量~",
+      "team": "横澤直人",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 40,
+      "year": 2017,
+      "title": "code for kohoku 子どものためのマップ",
+      "team": "code for kohoku",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 41,
+      "year": 2017,
+      "title": "とよのいいとこマップを広めたい",
+      "team": "豊野地区住民自治協議会 マップづくりの会",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 42,
+      "year": 2017,
+      "title": "ちば保育園マップ",
+      "team": "Code for Chiba パパママ部",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 43,
+      "year": 2017,
+      "title": "「互助」×「ＩＣＴ技術」を活用した「みまもりあいプロジェクト」",
+      "team": "みまもりあいプロジェクト",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 44,
+      "year": 2017,
+      "title": "めくるんの交通安全・日めくるん",
+      "team": "チーム「めくるん」",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 45,
+      "year": 2017,
+      "title": "御願マイスター",
+      "team": "御願マイスター",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 46,
+      "year": 2017,
+      "title": "自治体ポータルにイコマッシュ！",
+      "team": "生駒戦隊カエルンジャー",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 47,
+      "year": 2017,
+      "title": "日野市地域防犯ARアプリ",
+      "team": "伊藤一樹",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "日野市"
+      ],
+      "normalized_prefectures": [
+        "東京都"
+      ],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 48,
+      "year": 2017,
+      "title": "VALON",
+      "team": "水落陸人",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 49,
+      "year": 2017,
+      "title": "トイレビュー",
+      "team": "あおあや",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 50,
+      "year": 2017,
+      "title": "ちば保育園マップ",
+      "team": "Code for Chiba パパママ部",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 51,
+      "year": 2017,
+      "title": "室蘭百名坂",
+      "team": "日鋼情報システム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 52,
+      "year": 2017,
+      "title": "「互助」×「ＩＣＴ技術」を活用した「みまもりあいプロジェクト」",
+      "team": "みまもりあいプロジェクト",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 53,
+      "year": 2017,
+      "title": "標準的なバス情報フォーマット作成ツール",
+      "team": "西沢明",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 54,
+      "year": 2017,
+      "title": "標準的なバス情報フォーマット作成ツール",
+      "team": "西沢明",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 55,
+      "year": 2017,
+      "title": "wikiコンシェルジュfor岡山",
+      "team": "チームcradle",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 56,
+      "year": 2018,
+      "title": "トータル金魚ナビゲーション「Kingyo AI Navi」",
+      "team": "Code for Yamatokoriyama 金魚愛[AI]育成プロジェクトチーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 57,
+      "year": 2018,
+      "title": "グッバイ野良猫、ハロー地域猫",
+      "team": "木村 悦子",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 58,
+      "year": 2018,
+      "title": "バスストップ～乗り降りお知らせアプリ～",
+      "team": "Code for Saga はなせばわかる",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 59,
+      "year": 2018,
+      "title": "これからの「まびケア」に向けた避難所周辺施設情報",
+      "team": "まびケア運用チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 60,
+      "year": 2018,
+      "title": "都道府県議会会議録検索システム「ぎ～みる」",
+      "team": "ぎ〜みる",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 61,
+      "year": 2018,
+      "title": "国道・県道の構造的地理空間データ",
+      "team": "–",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 62,
+      "year": 2018,
+      "title": "安来市のオープンデータを活用して地域課題を研究する高校生の取り組み",
+      "team": "能義坂（のきさか）７＋３",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "安来市"
+      ],
+      "normalized_prefectures": [
+        "島根県"
+      ],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 63,
+      "year": 2018,
+      "title": "防災啓発アプリ オープンデータで自助の意識を高めよう",
+      "team": "名古屋大学 安田・遠藤・浦田研究室",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 64,
+      "year": 2018,
+      "title": "隣のおじいちゃんが逃げ遅れないために僕ができること 〜防災情報スピーカ〜",
+      "team": "おじいちゃん逃げて",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 65,
+      "year": 2018,
+      "title": "神エクセル解決アプリ「Excel→CSV」 単なる変換に非ず。オープンデータを促進し業務革新に誘う導火線ツール",
+      "team": "長野大学前川道博ゼミ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 66,
+      "year": 2018,
+      "title": "とれくるPON 福井県嶺南観光アプリ",
+      "team": "チームふくいデータチャレンジ",
+      "prefecture_mentions": [
+        "福井県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "福井県"
+      ],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 67,
+      "year": 2018,
+      "title": "議会を見える化するプロジェクト「議会マイニング」",
+      "team": "議会マイニング",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 68,
+      "year": 2018,
+      "title": "隣のおじいちゃんが逃げ遅れないために僕ができること 〜防災情報スピーカ〜",
+      "team": "おじいちゃん逃げて",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 69,
+      "year": 2018,
+      "title": "バスストップ～乗り降りお知らせアプリ～",
+      "team": "Code for Saga はなせばわかる",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 70,
+      "year": 2018,
+      "title": "これからの「まびケア」に向けた避難所周辺施設情報",
+      "team": "まびケア運用チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 71,
+      "year": 2018,
+      "title": "鉄道地質 with 避難場所",
+      "team": "–",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 72,
+      "year": 2018,
+      "title": "みにばす旅",
+      "team": "ネットワーク演習2018A班",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 73,
+      "year": 2018,
+      "title": "将来の日野市を想像・創造していく",
+      "team": "ネットワーク演習2018B班",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "日野市"
+      ],
+      "normalized_prefectures": [
+        "東京都"
+      ],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 74,
+      "year": 2018,
+      "title": "Wikiplate",
+      "team": "–",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 75,
+      "year": 2019,
+      "title": "石造物3Dアーカイブ",
+      "team": "石造物3Dアーカイブプロジェクト",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 76,
+      "year": 2019,
+      "title": "不審者・治安情報サービス「ガッコム安全ナビ」",
+      "team": "株式会社ガッコム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 77,
+      "year": 2019,
+      "title": "OTTOP",
+      "team": "OTTOP Community",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 78,
+      "year": 2019,
+      "title": "船内脱出ゲーム〜船長からの挑戦状〜",
+      "team": "うみねこパン",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 79,
+      "year": 2019,
+      "title": "すその阿波踊り「にわか連」可視化サービス”にわかにGO”",
+      "team": "Code for SUSONO",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 80,
+      "year": 2019,
+      "title": "小城藩日記プロジェクト",
+      "team": "吉賀夏子",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 81,
+      "year": 2019,
+      "title": "おにどこデータソン",
+      "team": "Code for MIKAWA with おにどこ実行委員会",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 82,
+      "year": 2019,
+      "title": "グラウンドデータの整備とオープンデータ化の取り組み",
+      "team": "兵庫県グラウンドデータ活用推進チーム",
+      "prefecture_mentions": [
+        "兵庫県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "兵庫県"
+      ],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 83,
+      "year": 2019,
+      "title": "ロジねこ",
+      "team": "ROJINECO PROJECT",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 84,
+      "year": 2019,
+      "title": "「まびケア」のその後：「まちケア」と防災に役立つデータセット公開",
+      "team": "「まびケア」運用チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 85,
+      "year": 2019,
+      "title": "自転車事故を無くしたいっ！Bicycle Scouter",
+      "team": "Code for AICHI",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 86,
+      "year": 2019,
+      "title": "プライバシに配慮した人流センサシステムの開発",
+      "team": "一関高専 藤原研究室Bチーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 87,
+      "year": 2019,
+      "title": "地域の課題をみつけだす 財政状況資料集Viewer",
+      "team": "澁谷英樹",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 88,
+      "year": 2019,
+      "title": "各駅昼間運行本数データ",
+      "team": "西沢明",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 89,
+      "year": 2019,
+      "title": "川崎シビックパワーバトル2019",
+      "team": "オープン川崎",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 90,
+      "year": 2019,
+      "title": "船内脱出ゲーム〜船長からの挑戦状〜",
+      "team": "うみねこパン",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 91,
+      "year": 2019,
+      "title": "「まびケア」のその後：「まちケア」と防災に役立つデータセット公開",
+      "team": "「まびケア」運用チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 92,
+      "year": 2019,
+      "title": "小城藩日記プロジェクト",
+      "team": "吉賀夏子",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 93,
+      "year": 2019,
+      "title": "あっちこっち れはっち！",
+      "team": "ちーむれはっち",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 94,
+      "year": 2019,
+      "title": "意義あり！",
+      "team": "UDC石川投票率向上委員会",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 95,
+      "year": 2019,
+      "title": "かぜおけ！",
+      "team": "わらしべーs（aga）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 96,
+      "year": 2019,
+      "title": "洋ナシ画像のオープンデータ化～外観検査⾃動化を⽬指して～",
+      "team": "スマートライフ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 97,
+      "year": 2019,
+      "title": "写真オープンデータ公開に向けて",
+      "team": "名古屋大学 安田・遠藤・浦田研究室 画像オープンデータ推進チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 98,
+      "year": 2019,
+      "title": "Kingyo AI Navi（LINE版）",
+      "team": "金魚愛[AI]育成プロジェクトチーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 99,
+      "year": 2019,
+      "title": "いきいきの輪",
+      "team": "いきいき行動for生駒",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 100,
+      "year": 2020,
+      "title": "ガタリコ",
+      "team": "チーム ガタリコ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 101,
+      "year": 2020,
+      "title": "#すそのんエール飯ドライブスルー弁当市場 在庫お知らせサービス",
+      "team": "Code for SUSONO",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 102,
+      "year": 2020,
+      "title": "ミュージカルとデータでまちの魅力発信！「川崎シビックプライド」",
+      "team": "オープン川崎/Code for Kawasaki",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 103,
+      "year": 2020,
+      "title": "東広島テイクアウトマップアプリ",
+      "team": "東広島テイクアウトプロジェクト（学生団体）",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 104,
+      "year": 2020,
+      "title": "空き地活用戦略本部",
+      "team": "TAKETA空き地戦略本部",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 105,
+      "year": 2020,
+      "title": "迷わず乗れるもん",
+      "team": "チームJin",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 106,
+      "year": 2020,
+      "title": "防災INSIGHT",
+      "team": "斎藤仁志",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 107,
+      "year": 2020,
+      "title": "自転車とローカル線のつながり",
+      "team": "ツナガルドボク",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 108,
+      "year": 2020,
+      "title": "食べてみりん",
+      "team": "食べてみりんプロジェクト",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 109,
+      "year": 2020,
+      "title": "みんなの名前オープンにします。IPAmj, LibreOffice, and…",
+      "team": "目黒純",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 110,
+      "year": 2020,
+      "title": "富山県公認新型コロナウイルス感染症対策サイト",
+      "team": "寺田一世",
+      "prefecture_mentions": [
+        "富山県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "富山県"
+      ],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 111,
+      "year": 2020,
+      "title": "CivicTech俯瞰図鑑",
+      "team": "俯瞰図鑑ズ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 112,
+      "year": 2020,
+      "title": "静岡県 富士山南東部/伊豆東部 点群3DTilesデータ",
+      "team": "柳下大",
+      "prefecture_mentions": [
+        "静岡県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "静岡県"
+      ],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 113,
+      "year": 2020,
+      "title": "senQyouプロジェクト",
+      "team": "senQyou",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 114,
+      "year": 2020,
+      "title": "QGISを用いた地域課題の見える化",
+      "team": "青葉区オープンデータPJ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 115,
+      "year": 2020,
+      "title": "道路の三次元点群データ配信基盤",
+      "team": "インディゴ・ラボチーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 116,
+      "year": 2020,
+      "title": "釣りドコ",
+      "team": "TEAM釣りドコ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 117,
+      "year": 2020,
+      "title": "「子どもとお出かけ情報サイトいこーよ」で地域の魅力再発見",
+      "team": "アクトインディ株式会社",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 118,
+      "year": 2020,
+      "title": "マルチプラットフォーム対応の応急危険度判定支援ツール",
+      "team": "ESRIジャパン株式会社",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 119,
+      "year": 2020,
+      "title": "触れる暑熱環境シミュレーション",
+      "team": "SORAプロジェクト",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 120,
+      "year": 2020,
+      "title": "PETS×LINE Botで遊んじゃおう！学んじゃおう！",
+      "team": "チーム ハルアオ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 121,
+      "year": 2020,
+      "title": "1ｍメッシュ標高データの可視化～龍野高校グラウンドを例に～",
+      "team": "龍野高校・課題研究 地理班",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 122,
+      "year": 2020,
+      "title": "Kidsプログラミングで、初めてのオープンデータ活用",
+      "team": "伊牟田雅子",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 123,
+      "year": 2020,
+      "title": "課題解決の課題解決",
+      "team": "SIDG(Social Innovation Design Group)",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人名＋所属（分類未確定）",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 124,
+      "year": 2020,
+      "title": "岐阜県版新型コロナウイルス対策サイト",
+      "team": "CODE for GIFU",
+      "prefecture_mentions": [
+        "岐阜県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "岐阜県"
+      ],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 125,
+      "year": 2020,
+      "title": "『アーバンデータチャレンジ2021』の応募件数を２倍にするためのアイデア",
+      "team": "太田一穂",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 126,
+      "year": 2020,
+      "title": "江東5区の最寄り避難施設データ",
+      "team": "小川大智",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 127,
+      "year": 2020,
+      "title": "「子どもとお出かけ情報サイトいこーよ」で地域の魅力再発見",
+      "team": "アクトインディ株式会社",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 128,
+      "year": 2020,
+      "title": "防災INSIGHT",
+      "team": "斎藤 仁志",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 129,
+      "year": 2020,
+      "title": "食べてみりん",
+      "team": "食べてみりんプロジェクト",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 130,
+      "year": 2020,
+      "title": "OwnTwin",
+      "team": "小関健太郎",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 131,
+      "year": 2021,
+      "title": "ＡＥＤシートとＡＥＤ設置場所のオープンデータ化",
+      "team": "UDC和歌山実行委員会",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 132,
+      "year": 2021,
+      "title": "由来のわかる地名カルタ「言の場」",
+      "team": "青島英和",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 133,
+      "year": 2021,
+      "title": "未来を創る教育DX",
+      "team": "ジオネクスト",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 134,
+      "year": 2021,
+      "title": "龍野高校周辺の内水氾濫ハザードマップ",
+      "team": "TTN75",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 135,
+      "year": 2021,
+      "title": "地域交通・観光活性化を目的とした謎解きゲームアプリ「船内脱出ゲーム なぞなぞクジラと不思議な船」",
+      "team": "チームうみねこパン",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 136,
+      "year": 2021,
+      "title": "佐賀水歴史マップ",
+      "team": "チーム水歴史",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 137,
+      "year": 2021,
+      "title": "Sake Analyzer",
+      "team": "日本酒Lovers",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 138,
+      "year": 2021,
+      "title": "室蘭時層写真プロジェクト",
+      "team": "Code for Muroran",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 139,
+      "year": 2021,
+      "title": "シビックテック井戸端キャスト",
+      "team": "Cキャス",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 140,
+      "year": 2021,
+      "title": "カーネル密度推定を利用した愛知県・犯罪ヒートマップ",
+      "team": "椙山女学園大学",
+      "prefecture_mentions": [
+        "愛知県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "愛知県"
+      ],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 141,
+      "year": 2021,
+      "title": "GakutoBeat",
+      "team": "すがけん2021",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 142,
+      "year": 2021,
+      "title": "新潟市道路網-POIグラフデータ",
+      "team": "鈴木 源吾",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "新潟市"
+      ],
+      "normalized_prefectures": [
+        "新潟県"
+      ],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 143,
+      "year": 2021,
+      "title": "インターネット不要！どこでもオフライン地図サーバ",
+      "team": "チーム青学",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 144,
+      "year": 2021,
+      "title": "定年退職後のセカンドライフ適正診断ツール「人生これから診断」はたらく・学ぶ・たのしむ さいたま市編の開発",
+      "team": "シビックテックさいたま",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "さいたま市"
+      ],
+      "normalized_prefectures": [
+        "埼玉県"
+      ],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 145,
+      "year": 2021,
+      "title": "バスあと何分ミニサイネージ",
+      "team": "がちもとさん",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 146,
+      "year": 2021,
+      "title": "Arakawa Digital Twin Online -荒川３Ｄ河川管内図 河川管理情報プラットフォームの構築-",
+      "team": "国土交通省関東地方整備局荒川下流河川事務所",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 147,
+      "year": 2021,
+      "title": "高山市におけるAIカメラを活用したデータ収集と地域での活用に向けて",
+      "team": "名古屋大学 安田・遠藤・浦田研究室",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "高山市"
+      ],
+      "normalized_prefectures": [
+        "岐阜県"
+      ],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 148,
+      "year": 2021,
+      "title": "位置情報ベースのタスク管理ツール LOBSTA で防災施設の点検・報告作業をデジタル化",
+      "team": "LOBSTA",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 149,
+      "year": 2021,
+      "title": "Urban Pulse – pg_scheduleserv によるスマートシティ向けスケジュールエンジン",
+      "team": "pgRouting Team",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 150,
+      "year": 2021,
+      "title": "伝統産業ｘＩＴで美濃焼の地域ブランディングを推進する活動",
+      "team": "CODE for GIFU",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 151,
+      "year": 2021,
+      "title": "バスあと何分ミニサイネージ",
+      "team": "がちもとさん",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 152,
+      "year": 2021,
+      "title": "室蘭時層写真プロジェクト",
+      "team": "Code for Muroran",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 153,
+      "year": 2021,
+      "title": "地域交通・観光活性化を目的とした謎解きゲームアプリ「船内脱出ゲーム なぞなぞクジラと不思議な船」",
+      "team": "チームうみねこぱん",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 154,
+      "year": 2021,
+      "title": "道路名別高速道路路線データ",
+      "team": "林由翔",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 155,
+      "year": 2021,
+      "title": "防災道の駅オープンデータ",
+      "team": "中国地域防災道の駅オープンデータ推進プロジェクトチーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 156,
+      "year": 2021,
+      "title": "“間抜け”定期を使って！会おう！マップ",
+      "team": "“間抜け”撲滅チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 157,
+      "year": 2021,
+      "title": "被災状況早期検知システム",
+      "team": "レジリエンスドローン",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 158,
+      "year": 2022,
+      "title": "岐阜ロゲ",
+      "team": "岐阜ロゲ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 159,
+      "year": 2022,
+      "title": "橋梁流失リスクのオープンデータから始める気候変動適応ワークショップ「X-Bridge」",
+      "team": "X-Bridge Project",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 160,
+      "year": 2022,
+      "title": "iPhoneで作るバリアフリーマップ",
+      "team": "田中圭ゼミ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 161,
+      "year": 2022,
+      "title": "メタ巡検ーメタバース上で行う新しいフィールドワークの提案ー",
+      "team": "地理×女子",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 162,
+      "year": 2022,
+      "title": "関数創発コミュニティ『かんすうや』",
+      "team": "かんすうや",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 163,
+      "year": 2022,
+      "title": "鬼死骸村絵図デジタルマップ",
+      "team": "鬼死骸村探検隊",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 164,
+      "year": 2022,
+      "title": "防災アプリ「SHS災害.info」の開発",
+      "team": "佐土原高校 情報技術部",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 165,
+      "year": 2022,
+      "title": "自治会活動のデジタル化～自治会をハックしよう～",
+      "team": "Code for Muroran",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 166,
+      "year": 2022,
+      "title": "激アツ！昆虫マップ",
+      "team": "チーム 激アツ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 167,
+      "year": 2022,
+      "title": "ランダムな言葉でめぐる謎解き公園探索",
+      "team": "横井武志",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 168,
+      "year": 2022,
+      "title": "インタラクティブなデジタルサイネージ Act-is",
+      "team": "広田 椋祐",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 169,
+      "year": 2022,
+      "title": "座標とれ～る",
+      "team": "新・平岡",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 170,
+      "year": 2022,
+      "title": "Linked Data API Navi",
+      "team": "uedayou",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 171,
+      "year": 2022,
+      "title": "子ども達とふるさとへの愛着を育てる「くさつお宝マップ」",
+      "team": "草津おみやげラボ情報部",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 172,
+      "year": 2022,
+      "title": "豊山町における介護予防を目的としたデータの収集・活用",
+      "team": "名古屋大学健康長寿グループ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "豊山町"
+      ],
+      "normalized_prefectures": [
+        "愛知県"
+      ],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 173,
+      "year": 2022,
+      "title": "観光DX推進2022 in 飛騨高山",
+      "team": "チームそしゃそやぞ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 174,
+      "year": 2022,
+      "title": "みんなが使える、パッとわかる オープンデータ活用プラットフォーム Class Studio",
+      "team": "鈴鹿 守俊",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 175,
+      "year": 2022,
+      "title": "インフラ構造物の工事/業務/点検結果などの情報を3D管理するアプリケーション",
+      "team": "富士通株式会社 社会システム事業本部",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 176,
+      "year": 2022,
+      "title": "浸水想定区域における道路維持管理計画の策定支援",
+      "team": "パシフィックコンサルタンツ株式会社/株式会社三英技研",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 177,
+      "year": 2022,
+      "title": "PLATEAU YOKOHAMA タンジブルインタフェース",
+      "team": "PLATEAU YOKOHAMA Project",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 178,
+      "year": 2022,
+      "title": "規制緩和によるドローン到達可能エリアシミュレーションマップ",
+      "team": "田村俊太朗",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 179,
+      "year": 2022,
+      "title": "商店街イベント応援プロジェクトと店舗オープンデータの活用",
+      "team": "神島高校「神島屋」",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "大学・高専・学校",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 180,
+      "year": 2022,
+      "title": "ハザードマップゲーム（遊ぶハザードマップ）",
+      "team": "ディレクティングマップ",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 181,
+      "year": 2022,
+      "title": "インフラ構造物の工事/業務/点検結果などの情報を3D管理するアプリケーション",
+      "team": "富士通株式会社 社会システム事業本部",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 182,
+      "year": 2022,
+      "title": "浸水想定区域における道路維持管理計画の策定支援",
+      "team": "パシフィックコンサルタンツ株式会社/株式会社三英技研",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "企業",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 183,
+      "year": 2022,
+      "title": "耳で聞く水害ハザードマップ",
+      "team": "長田英幸",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 184,
+      "year": 2022,
+      "title": "橋梁流失リスクのオープンデータから始める気候変動適応ワークショップ「X-Bridge」",
+      "team": "X-Bridge Project",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 185,
+      "year": 2022,
+      "title": "看護学生がつくるバリアフリーの3Dタウン",
+      "team": "ミッションタウン3D化チーム",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 186,
+      "year": 2022,
+      "title": "自治会活動のデジタル化～自治会をハックしよう～",
+      "team": "Code for Muroran",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "シビックテック・地域コミュニティ",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 187,
+      "year": 2022,
+      "title": "ねこにげ～ペットと避難できる避難所マップ～",
+      "team": "チームnekonige?",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "プロジェクト・任意チーム",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 188,
+      "year": 2022,
+      "title": "鯉のテーマパーク「鯉っちゃう？」",
+      "team": "鯉っちゃう？制作委員会",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 189,
+      "year": 2022,
+      "title": "関数創発コミュニティ『かんすうや』",
+      "team": "かんすうや",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "個人・所属不明",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title",
+        "team"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 190,
+      "year": 2023,
+      "title": "「Knight モード」で帰らナイト。",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 191,
+      "year": 2023,
+      "title": "みんなのトイレマップ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 192,
+      "year": 2023,
+      "title": "GoVote KAWASAKI ～さそいあって選挙にいこう！～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 193,
+      "year": 2023,
+      "title": "車窓Grapher",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 194,
+      "year": 2023,
+      "title": "岐阜ロゲ ver.2",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 195,
+      "year": 2023,
+      "title": "日本全国の町丁目別緑被率オープンデータ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 196,
+      "year": 2023,
+      "title": "防災かるたアプリを活用した子供の防災意識改善に関する取り組み",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 197,
+      "year": 2023,
+      "title": "HIYAMAP～GISを活用した安心・安全な「まち」づくり～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 198,
+      "year": 2023,
+      "title": "人流データによる地域魅力度可視化システム",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 199,
+      "year": 2023,
+      "title": "ラーメン食べても罪滅ぼしウォーキング",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 200,
+      "year": 2023,
+      "title": "桜咲プロジェクト in 奈良",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 201,
+      "year": 2023,
+      "title": "Bus TimeTable by Edge Runtime",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 202,
+      "year": 2023,
+      "title": "PLATEAUを利用した名古屋市の犯罪マップと類似領域検索",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "名古屋市"
+      ],
+      "normalized_prefectures": [
+        "愛知県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 203,
+      "year": 2023,
+      "title": "石橋供養塔から復元する江戸時代の交通環境 ‐埼玉県坂戸市を事例として‐",
+      "team": "",
+      "prefecture_mentions": [
+        "埼玉県"
+      ],
+      "municipality_mentions": [
+        "坂戸市"
+      ],
+      "normalized_prefectures": [
+        "埼玉県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 204,
+      "year": 2023,
+      "title": "似た境遇のひとり親同士が繋がれ相談し合えるトークアプリ「ペアチル」",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 205,
+      "year": 2023,
+      "title": "メタ観光",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 206,
+      "year": 2023,
+      "title": "GTFSデータの整備及び利活用促進のためのツール群の開発",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 207,
+      "year": 2023,
+      "title": "地方公共交通の運用の効率測定を自動化するMaaS DXサービス",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 208,
+      "year": 2023,
+      "title": "CrossPlatform GISViewer",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 209,
+      "year": 2023,
+      "title": "獣害マップ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 210,
+      "year": 2023,
+      "title": "安芸高田市に人を集めたい！",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "安芸高田市"
+      ],
+      "normalized_prefectures": [
+        "広島県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 211,
+      "year": 2023,
+      "title": "石橋供養塔から復元する江戸時代の交通環境 ‐埼玉県坂戸市を事例として‐",
+      "team": "",
+      "prefecture_mentions": [
+        "埼玉県"
+      ],
+      "municipality_mentions": [
+        "坂戸市"
+      ],
+      "normalized_prefectures": [
+        "埼玉県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 212,
+      "year": 2023,
+      "title": "読み聞かせナビ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 213,
+      "year": 2023,
+      "title": "ウィキペディアで地域情報を世界に発信",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 214,
+      "year": 2023,
+      "title": "長野県の橋梁GIS",
+      "team": "",
+      "prefecture_mentions": [
+        "長野県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "長野県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 215,
+      "year": 2023,
+      "title": "道の駅API",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 216,
+      "year": 2023,
+      "title": "車窓Grapher",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 217,
+      "year": 2023,
+      "title": "PLATEAUを利用した名古屋市の犯罪マップと類似領域検索",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "名古屋市"
+      ],
+      "normalized_prefectures": [
+        "愛知県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 218,
+      "year": 2023,
+      "title": "エンサイクルペディア",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 219,
+      "year": 2023,
+      "title": "Bus TimeTable by Edge Runtime",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 220,
+      "year": 2023,
+      "title": "安芸高田市に人を集めたい！",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "安芸高田市"
+      ],
+      "normalized_prefectures": [
+        "広島県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 221,
+      "year": 2023,
+      "title": "地方公共交通の運用の効率測定を自動化するMaaS DXサービス",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 222,
+      "year": 2023,
+      "title": "日本全国WiFi探しの旅",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 223,
+      "year": 2023,
+      "title": "どこでも使えるWEBスタンプラリー",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 224,
+      "year": 2023,
+      "title": "熊本県文化財一覧 地図検索",
+      "team": "",
+      "prefecture_mentions": [
+        "熊本県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "熊本県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 225,
+      "year": 2023,
+      "title": "マイ議会 ―地方議会のオープンデータ体験プラットフォーム―",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 226,
+      "year": 2023,
+      "title": "玉名市文化財を地図上検索",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "玉名市"
+      ],
+      "normalized_prefectures": [
+        "熊本県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 227,
+      "year": 2023,
+      "title": "地図で見る熊本市校区別世帯数",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "熊本市"
+      ],
+      "normalized_prefectures": [
+        "熊本県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 228,
+      "year": 2023,
+      "title": "オープンデータ検索・取組状況可視化アプリ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 229,
+      "year": 2024,
+      "title": "ヒヤリハットから作成するバリアフリーマップ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 230,
+      "year": 2024,
+      "title": "名大生・山高生によるデータを利活用した観光まちづくりin飛騨高山",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 231,
+      "year": 2024,
+      "title": "PhotoBot",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 232,
+      "year": 2024,
+      "title": "岐阜ロゲ ver.3",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 233,
+      "year": 2024,
+      "title": "プレイ＆サバイブ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 234,
+      "year": 2024,
+      "title": "和光市こどもの居場所オープンデータ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [
+        "和光市"
+      ],
+      "normalized_prefectures": [
+        "埼玉県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 235,
+      "year": 2024,
+      "title": "デジタル地球儀",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 236,
+      "year": 2024,
+      "title": "人流ハック ～データで遊ぶ都市体験～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 237,
+      "year": 2024,
+      "title": "千葉移住サポートデータ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 238,
+      "year": 2024,
+      "title": "廃食油回収アプリ「ナビッシュ」の提案 / ～捨てない未来の新エネルギー～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 239,
+      "year": 2024,
+      "title": "地方移住支援アプリ「移住シミュレーション」",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 240,
+      "year": 2024,
+      "title": "広島県におけるデータ利活用の取り組みについて",
+      "team": "",
+      "prefecture_mentions": [
+        "広島県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "広島県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 241,
+      "year": 2024,
+      "title": "柑橘類産地としての持続性の維持・向上のために － 支援ツールとしての地形データ等を活用した3DWebGIS －",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 242,
+      "year": 2024,
+      "title": "おでかけ提案アプリ まちマッチング",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 243,
+      "year": 2024,
+      "title": "内水氾濫常襲地における被害予測",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 244,
+      "year": 2024,
+      "title": "「もちコレ」を活用した「お餅トッピングパーティ」の実践",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 245,
+      "year": 2024,
+      "title": "ぽいくる（Poicle）",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 246,
+      "year": 2024,
+      "title": "SAGAスマート街なかプロジェクトの議論支援システム群",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 247,
+      "year": 2024,
+      "title": "みんなの自主防",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 248,
+      "year": 2024,
+      "title": "『インフラすごろく』 〜インフラツーリズムのラストワンマイルを解決して、すごろくをめぐるようにインフラめぐり〜",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 249,
+      "year": 2024,
+      "title": "AIを活用した地域資源の発掘と地域助け合いネットワークの構築",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 250,
+      "year": 2024,
+      "title": "駅キャラFILES",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 251,
+      "year": 2024,
+      "title": "玉名未来づくり研究所",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 252,
+      "year": 2024,
+      "title": "ポイバスター / ～ポイ捨てゴミを捕獲して街と一緒にレベルアップ！～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 253,
+      "year": 2024,
+      "title": "埼玉県全域における石橋供養塔のアーカイブ化",
+      "team": "",
+      "prefecture_mentions": [
+        "埼玉県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "埼玉県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 254,
+      "year": 2024,
+      "title": "おでかけ提案アプリ まちマッチング",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 255,
+      "year": 2024,
+      "title": "ぽいくる（Poicle）",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 256,
+      "year": 2024,
+      "title": "ぽいくる（Poicle）",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 257,
+      "year": 2025,
+      "title": "ちゅーりんうぉっち",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 258,
+      "year": 2025,
+      "title": "通報しに行っちゃお！言っちゃお！～若者の社会参画の促進～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 259,
+      "year": 2025,
+      "title": "3D-BW (3D Break-Water Simulator)",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 260,
+      "year": 2025,
+      "title": "クイズでつなぐ石川のまち",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 261,
+      "year": 2025,
+      "title": "遊びを加えた山の危険度認識と豪雨災害に向けた避難意識の向上策",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 262,
+      "year": 2025,
+      "title": "Live Shibuya Digital Twin：ライブデータ×3D×VRによる都市状況可視化と生成AIによるリアルタイム世界改変",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 263,
+      "year": 2025,
+      "title": "和算を嗜む ー ダンジョンＲＰＧ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 264,
+      "year": 2025,
+      "title": "九州元気マップ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 265,
+      "year": 2025,
+      "title": "3Dで体験する次世代インフラツーリズムとメンテナンス教育ツール",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 266,
+      "year": 2025,
+      "title": "選挙中じゃないときも、議員の「日々の活動」や「地域の問題や未来についてどう考えているのか」がわかる“さいたまのせいじ（政治）見える化”プロジェクト /",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 267,
+      "year": 2025,
+      "title": "デジタル版「菊池ふるさとかるた」",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 268,
+      "year": 2025,
+      "title": "広島県インフラマネジメント基盤Dobox等で樹園地の持続可能性を考えてみた・・・",
+      "team": "",
+      "prefecture_mentions": [
+        "広島県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "広島県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 269,
+      "year": 2025,
+      "title": "のぼレコ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 270,
+      "year": 2025,
+      "title": "交通安全オープンデータを活用した総合オンラインマップの構築と事故対策支援への応用",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 271,
+      "year": 2025,
+      "title": "迷わないバスナビ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 272,
+      "year": 2025,
+      "title": "～都市居住環境を高速でデジタル化～ 生成AI駆動型三次元建物モデリングシステム",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 273,
+      "year": 2025,
+      "title": "災害データ可視化サービス「DP Note」の開発",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 274,
+      "year": 2025,
+      "title": "水のみち散策",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 275,
+      "year": 2025,
+      "title": "特殊橋における3次元モデルを活用した維持管理手法",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 276,
+      "year": 2025,
+      "title": "子ども統計教室「まちケア・ステップ」",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 277,
+      "year": 2025,
+      "title": "通報しに行っちゃお！言っちゃお！～若者の社会参画の促進～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 278,
+      "year": 2025,
+      "title": "広島県の取組〜2025〜",
+      "team": "",
+      "prefecture_mentions": [
+        "広島県"
+      ],
+      "municipality_mentions": [],
+      "normalized_prefectures": [
+        "広島県"
+      ],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 279,
+      "year": 2025,
+      "title": "飛騨高山をデジタル都市へ～名大生・山高生の観光まちづくりプロジェクト～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 280,
+      "year": 2025,
+      "title": "視線入力どうぶつクイズゲーム",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 281,
+      "year": 2025,
+      "title": "Poetech太宰府",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 282,
+      "year": 2025,
+      "title": "ANSHIN JAPAN",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 283,
+      "year": 2025,
+      "title": "持続可能な街づくりのための指標とデータ分析基盤の開発",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 284,
+      "year": 2025,
+      "title": "マイボ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 285,
+      "year": 2025,
+      "title": "迷わないバスナビ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 286,
+      "year": 2025,
+      "title": "GTFSを使ったバス停留所案内の多言語対応の推進",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 287,
+      "year": 2025,
+      "title": "BODIK / Data Viewer",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 288,
+      "year": 2025,
+      "title": "九州元気マップ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 289,
+      "year": 2025,
+      "title": "ノーコード地域アプリ作成プラットフォーム",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 290,
+      "year": 2025,
+      "title": "3D-BW / (3D Break-Water Simulator)",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 291,
+      "year": 2025,
+      "title": "VP Studio",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 292,
+      "year": 2025,
+      "title": "4D因果律に基づくインフラ管理システム ～4D Causal Infrastructure Management (4D-CIM)～",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 293,
+      "year": 2025,
+      "title": "3Dで体験する次世代インフラツーリズムとメンテナンス教育ツール",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 294,
+      "year": 2025,
+      "title": "「ドローン×AI」によるインフラ維持管理",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 295,
+      "year": 2025,
+      "title": "AI×市民×行政でつくる次世代インフラ点検アプリ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 296,
+      "year": 2025,
+      "title": "自然言語で検索・診断できる3Dデータのインフラ点検ＤＸ",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    },
+    {
+      "record_index": 297,
+      "year": 2025,
+      "title": "Live Shibuya Digital Twin：ライブデータ×3D×VRによる都市状況可視化と生成AIによるリアルタイム世界改変",
+      "team": "",
+      "prefecture_mentions": [],
+      "municipality_mentions": [],
+      "normalized_prefectures": [],
+      "organization_category": "記載なし",
+      "evidence_level": "candidate_from_award_record",
+      "source_fields": [
+        "title"
+      ],
+      "caveat": "作品名・チーム名の明示文字列から抽出した候補。地域は作品の対象地域を示す場合があり、受賞者・団体の所在地とは限らない。団体区分も正式な法人格を確認したものではない。"
+    }
+  ]
+}
