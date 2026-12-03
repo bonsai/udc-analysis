@@ -121,6 +121,18 @@
       "label": "社会的効果",
       "description": "行動変容、課題認知、継承、利便性、防災力など期待・確認される変化。",
       "evidence": "source_or_analyst_extracted"
+    },
+    {
+      "id": "GeographicArea",
+      "label": "地域属性",
+      "description": "作品名・チーム名や作品資料から特定される対象地域。団体所在地とは区別する。",
+      "evidence": "source_or_analyst_extracted"
+    },
+    {
+      "id": "OrganizationCategory",
+      "label": "団体属性",
+      "description": "チーム・制作者の属性を、行政・教育機関・企業・非営利・市民コミュニティ等に整理した分析用分類。正式な法人格とは区別する。",
+      "evidence": "source_or_analyst_extracted"
     }
   ],
   "relations": [
@@ -228,6 +240,20 @@
       "domain": "AwardedWork",
       "range": "社会的効果",
       "description": "作品が目指す社会的な変化。"
+    },
+    {
+      "id": "targetsGeography",
+      "label": "対象地域の言及",
+      "domain": "AwardedWork",
+      "range": "GeographicArea",
+      "description": "作品名・チーム名・公開資料に示された対象地域。所在地と同一視しない。"
+    },
+    {
+      "id": "hasOrganizationCategory",
+      "label": "団体属性",
+      "domain": "Team",
+      "range": "OrganizationCategory",
+      "description": "チーム欄の根拠文字列から暫定分類する。根拠不足は未分類として保持する。"
     }
   ],
   "vocabularies": {
@@ -267,7 +293,9 @@
     "type": "ProjectType",
     "title": "AwardedWork",
     "team": "Team",
-    "source_url": "SourcePage"
+    "source_url": "SourcePage",
+    "geographic_attributes": "data/udc_attributes.json",
+    "organization_attributes": "data/udc_attributes.json"
   },
   "analytical_workflow": [
     {
