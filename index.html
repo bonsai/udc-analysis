@@ -201,7 +201,7 @@
 <section class="panel" id="tab-charts" role="tabpanel" aria-labelledby="tab-btn-charts">
   <div class="card">
     <h2>受賞データをグラフで見る</h2>
-    <p>2015〜2025年の受賞データを、年別・賞別・テーマ別・タイプ別に可視化します。グラフは <strong>data/udc_awards.json</strong> を読み込んで自動集計します。</p>
+    <p>2015〜2025年の受賞データを、年別・賞別・テーマ別・タイプ別に可視化します。グラフは <strong>data/udc_awards.json</strong> と <strong>data/udc_attributes.json</strong> を読み込んで自動集計します。</p>
     <div class="nums">
       <div class="num"><b id="chart-total">—</b><span>受賞データ件数</span></div>
       <div class="num"><b id="chart-years">—</b><span>対象年数</span></div>
@@ -214,6 +214,9 @@
     <div class="chart-card"><h3>年別の賞の内訳</h3><div class="chart-box"><canvas id="chart-award-tiers" aria-label="年別の賞の内訳"></canvas></div></div>
     <div class="chart-card"><h3>テーマ別の件数</h3><div class="chart-box"><canvas id="chart-themes" aria-label="テーマ別の件数"></canvas></div></div>
     <div class="chart-card"><h3>タイプ別の件数</h3><div class="chart-box"><canvas id="chart-types" aria-label="タイプ別の件数"></canvas></div></div>
+    <div class="chart-card"><h3>作品名・チーム名に明記された都道府県</h3><div class="chart-box"><canvas id="chart-prefectures" aria-label="都道府県別の地域言及件数"></canvas></div></div>
+    <div class="chart-card"><h3>作品名・チーム名に明記された市区町村</h3><div class="chart-box"><canvas id="chart-municipalities" aria-label="市区町村別の地域言及件数"></canvas></div></div>
+    <div class="chart-card"><h3>チーム欄から読み取れる団体属性</h3><div class="chart-box"><canvas id="chart-organizations" aria-label="団体属性別の受賞レコード件数"></canvas></div></div>
   </div>
   <div class="card">
     <h2>集計上の注意</h2>
@@ -222,6 +225,9 @@
       <li>同じ作品が複数の賞・部門に掲載されている場合、別々のレコードとして数えます。ユニークな作品数とは一致しないことがあります。</li>
       <li>テーマ・タイプのグラフは、該当項目が入力されているレコードのみを集計します。</li>
       <li>賞の内訳は賞名の文字列から金賞級・銀賞級・銅賞級・特別賞等に機械的に分類した参考値です。公式の賞位体系そのものではありません。</li>
+      <li>地域グラフは作品名・チーム名に明記された地名の候補です。作品の対象地域を示す場合があり、団体所在地とは限りません。市区町村から都道府県を補完したものも含みます。</li>
+      <li>団体属性はチーム欄のキーワードによる暫定分類です。正式な法人格を確認したものではありません。「記載なし」「個人・所属不明」も含め、分類できないデータを隠しません。</li>
+      <li>地域・団体の件数も受賞レコード単位です。同じ作品が複数の賞に掲載されている場合は重複して数えます。</li>
     </ul>
     <p class="chart-note" id="chart-status" role="status">グラフデータを読み込む準備ができています。</p>
   </div>
